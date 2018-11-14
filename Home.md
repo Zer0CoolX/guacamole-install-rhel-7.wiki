@@ -1,4 +1,4 @@
-# Apache Guacamole Installation Script Wiki
+### Apache Guacamole Installation Script Wiki
 While the installation script can and should help speed up installation and configuration of Apache Guacamole on a RHEL/CentOS 7.x (and up) server, using it without understanding:
 
 What the script itself does
