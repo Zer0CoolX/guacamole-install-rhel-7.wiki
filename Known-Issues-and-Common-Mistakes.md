@@ -4,3 +4,5 @@
 
 ### Known Issues
 * MySQL Connector 8.x can have issues with MariaDB in some configurations. It is possible to solve this by either using a 5.x version of MySQL Connector or by setting the server timezone to UTC; `timedatectl set-timezone UTC` and `systemctl restart mariadb`. More recent tests (11/14/2018) on RHEL/CentOS (7.5+), MariaDB and MySQL Connector 8.0.13 did not exhibit this issue.
+* Currently the script will not run properly in "silent" mode. In other words you cannot run it as a single command with the needed parameters provided as arguments in an unattended way. You need to run the script itself and a person needs to interact with the prompts.
+* Currently the help menu is very dated and needs to be redone. It is missing the majority of options/prompts and may be inaccurate in other ways.
