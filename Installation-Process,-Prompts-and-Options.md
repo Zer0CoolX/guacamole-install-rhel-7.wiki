@@ -1,5 +1,7 @@
 This page will document the capabilities of the guac-install.sh script. Some features are executed by default and others are optional and user selectable via the prompts presented in interactive mode.
 
+**WARNING: It is highly recommended to test this script in a dev environment prior to using it in a production setting!**
+
 ## 1. Source of Installation
 When initially run, the script will display information about the Stable version and git version of Apache Guacamole as well as the Distro name, Major version number and machine architecture. This is when we pick the source to install ALL Guacamole packages provided by Apache from.
 
