@@ -12,6 +12,14 @@ I generally do my testing in 2 VM's, a RHEL and a CentOS based VM (both minimal 
 5. When the script completes, I load the Guacamole web client on the local network by IP address.
 6. If the login page loads, I attempt logins with all the selected authentication methods.
 
+### Default options I always select
+* I always install Nginx
+* I never use LetsEncrypt
+* I always leave the Java KeyStore prompts and the self-signed SSL cert prompts empty (generally you may enter things like country, email address, etc.)
+
+Everything else I try in different combinations. Its possible I may overlook a combination of options.
+
+### Positive Results
 If I am able to get to the site locally, the login page loads and login without error I presume that the script is working. This is of course not a perfect method, but even so it is a lengthy process to go through many times over.
 
 ### What this method does not uncover
