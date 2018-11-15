@@ -6,6 +6,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 3. Possibly alter the default Guacamole admin credentials. Maybe randomize both so they aren't easily guessed by an attacker if the default account isn't removed/disabled after install. The downside is this may make it harder for people to access the default admin account down the road if needed.
 4. Remove the `iptables` portion of the script and assume `firewalld`.
 5. Remove checks for OS versions lower than 7.x which use old methods of activating services, etc. Basically assume version 7.x or up.
+6. Adding options to setup LDAPS (encrypted LDAP) including the proper configuration file entries and specifying the certificate to use.
 
 ### Things I have decided against doing in this script
 1. This script will always be for fresh installs and not updating. I may in the future develop a separate script in a separate Github repo to perform updates/upgrades.
