@@ -1,5 +1,7 @@
 I will post my testing results here. This is more a baseline for expected results vs. a fact that a combination will work.
 
+If you can help test I would greatly appreciate it. Especially if you are able to test aspects of the script that I cannot regularly, like LetsEncrypt (I am trying to work out a way to test this myself).
+
 ### Testing Procedure
 I generally do my testing in 2 VM's, a RHEL and a CentOS based VM (both minimal installs) without a public domain. I will on occasion fire up a RHEL/CentOS VM installed as a "Server with GUI" to help more easily address issues, but generally this is not assumed. These VM's have access to the internet and I have root/sudo abilities on the machines. I snapshot the VM prior to downloading or running the script and revert to that snapshot should the script fail to retest it (and the whole process) over again. I generally set the VM hardware to 4x vCPU's, 4-8GB RAM, ~100GB (or less) HDD, and UEFI boot. These specs are for testing only, for desired specs to use in production check Apache Guacamole documentation.
 
