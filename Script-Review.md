@@ -1,0 +1,24 @@
+Some of the parameters used by the script are not prompted for when the script is run but instead read from variables in the script that should be reviewed and verified prior to any attempt to run the script. This page will describe those variables and other aspects of the script that should be checked prior to running the script for the best results. I will not cover every single variable and consideration, just the major ones that should be commonly reviewed. I do highly recommend looking over the full script and ensuring it meets your needs and standards.
+
+### Important Variables
+I will try and list these in the same basic order they appear within the script starting at the top.
+
+* **ADM_POC** - This is a text string that is only used to display point of contact information for the administrator of the Guacamole server/maintainer of the script in your environment. This is only used to display this information in the completion messages when the script has finished running in case the person running the script isnt the same person who acquired it and possibly customized it. You can leave it or change it to anything you like.
+* **GUAC_STBL_VER** - This is/should be the latest version number as per the official Apache Guacamole site [here](https://guacamole.apache.org/releases/). You may however decide to set it to a prior version. This is manually updated so be sure to check the site and adjust this variable prior to running the script.
+* **MYSQL_CON_VER** - The version of the MySQL Connector from [here](https://dev.mysql.com/downloads/connector/j/8.0.html). 5.x and 8.x versions are valid as of this time.
+* **LIBJPEG_VER** - The latest version of the libjpeg-turbo from [here](https://sourceforge.net/projects/libjpeg-turbo/).
+* **MAVEN_VER** - The latest version of Apache Maven from [here](https://maven.apache.org/download.cgi). This is only used when git is used as the source for Guacamole.
+* **GUAC_PORT** and **MYSQL_PORT** - The ports used by Guacamole itself and MySQL. Typically these can be left as is.
+* **Key Sizes** (comment "heading over 4 variables") - These are the default key sizes used by the Java KeyStore, LetsEncrypt, SSL self-signed cert and DHE. These are all prompted for when appropriate when the script is run, these variables only change the default values.
+* **Default Credentials** (comment "heading over 5 variables") - These are the default credentials used for MySQL, the Guacamole database and the Java KeyStore. These are all prompted for when appropriate when the script is run, these variables only change the default values.
+* **GUAC_URIPATH_DEF** - This is the default URI path used by Nginx. This is prompted for when appropriate when the script is run, this variable only changes the default value.
+* **GUACSERVER_HOSTNAME_DEF** - This is the default hostname for the prompt "Enter the Guacamole Server IP address or hostname" after having said "yes" to installing Nginx. This variable only changes the default value. The entered value is used throughout the script in the Nginx configurations and the Guacamole properties file.
+* **URLS** (comment "heading over 2 variables") - The base MySQL Connector and libjpeg-turbo URLS. Should only be changed if the URL/site for these programs changes.
+* Dirs and File Names (comment "heading over 4 variables") - These variables determine the lib directory and guacamole configuration file name which should not need to be changed. The last 2 variables set the name of the MySQL Connector and libjpeg-turbo base file names, which are also unlikely to need alteration.
+* **NGINX_URL** - The base url to download Nginx from, taking into account OS name, OS major version and CPU architecture. This shouldnt need to be changed.
+
+### Source Variables
+The function `src_vars` sets variables according to the source chosen to install Guacamole from. There are variables to set the Guacamole version, the base URL to acquire Guacamole from, the base names of the Guacamole server/client, the base names of extensions like the JDBC or LDAP extensions as well as the installation directory of Guacamole and the logfile name. Most of this should not need to be changed and pulls from the official Apache site for stable and the official Github repo for git.
+
+### Considerations
+Overall, the most frequent changes for most people will be to the versions of software used, the default credentials and a few of the variables that control parameters like URI path or hostname. I tend to check the versions of the stable version of Guacamole, MySQL Connector, libjpeg-turbo and Maven with some regularity and update the script for the newest tested versions when possible.
