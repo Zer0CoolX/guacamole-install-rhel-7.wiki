@@ -1,1 +1,7 @@
-x
+This page will list as many helpful resources as I can compile for understanding Apache Guacamole and the other packages installed by this script.
+
+- [Apache Guacamole Documentation](https://guacamole.apache.org/doc/gug/)
+- [Apache Guacamole Releases](https://guacamole.apache.org/releases/)
+- [Nginx Documentation](https://nginx.org/en/docs/)
+- [Mozilla SLL Configuration Generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/). Used to help create the Nginx configs.
+- [Qualys SSL Labs - SSL Server Test](https://www.ssllabs.com/ssltest/). Useful for testing the security of your Nginx/SSL configuration.
