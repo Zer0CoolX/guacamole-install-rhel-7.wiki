@@ -3,6 +3,7 @@ I highly encourage those using this script to report any bugs you come across as
 To help me help you, please **do** the following when reporting an issue:
 * Use the "Issues" tab in this repo and check to ensure the issue has not already been reported and/or fixed.
 * Check [here](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Known-Issues-and-Common-Mistakes) for known issues, fixes and common mistakes.
+* Check here for troubleshooting steps and attempt all relevant troubleshooting.
 * Is the problem your facing specific to your unique setup or would it affect others? (please do not submit an issue unless you are fairly sure the problem is not unique to your setup and you feel it is likely to impact others)
 * If no report currently exists, click the "New issue" button.
 * Enter a descriptive and meaningful subject for the issue. Ex: "Script fails during the Compiling Guacamole Server stage".
