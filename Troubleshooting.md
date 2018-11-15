@@ -3,7 +3,7 @@ These are some basic troubleshooting steps and reminders in case you run into an
 ### Considerations:
 1. Are you running RHEL or CentOS, at least version 7.0 or higher? If not this is a requirement.
 2. Did you download the script direct from the official source on Github at https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/guac-install.sh? If not download it from this source.
-3. Have you reviewed the script according to the directions on this page? If not read over the post and ensure all variables in the script are current and meet your needs.
+3. Have you reviewed the script according to the directions on this [page](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Script-Review)? If not read over the post and ensure all variables in the script are current and meet your needs.
 4. Did you set the guac-install.sh script to be executable as per the directions in the README? If not do so.
 5. Did you run the script as a sudo user or as root? If not do so.
 6. Does the server you are installing on have an internet connection? If not this is required for the script to work.
