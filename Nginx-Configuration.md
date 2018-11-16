@@ -1,6 +1,6 @@
 The Apache Guacamole install script can configure Nginx in 2 ways in its current form. The first being a "basic" setup and the other being a more security focused setup. The install menu prompts for this by asking "Use a more secure Nginx SSL configuration? (default no)". If "yes" is selected an additional menu asks if the user wants to also use Forward Secrecy/DHE. If so an additional menu asks for the key strength to use for the DHE file (dhparam.pem).
 
-Both options, by default, force HTTPS on all connections. If this is not desirable you would need to either edit the `nginxinstall` function in the Guacamole install script or alter the `/etc/nginx/conf.d/guacamole.conf` and/or `/etc/nginx/conf.d/guacamole_ssl.conf` files after the script completes and restarting the Nginx service after making changes.
+Both options, by default, force/redirect HTTPS on all connections. If this is not desirable you would need to either edit the `nginxinstall` function in the Guacamole install script or alter the `/etc/nginx/conf.d/guacamole.conf` and/or `/etc/nginx/conf.d/guacamole_ssl.conf` files after the script completes and restarting the Nginx service after making changes.
 
 These conf files have a few interesting portions to them I want to lay out here. In the defualt form, the `guacamole.conf` is basically configured to redirect HTTP requests to HTTPS thus using the `guacamole_ssl.conf` configuration.
 
