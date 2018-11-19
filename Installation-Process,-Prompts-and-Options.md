@@ -28,12 +28,12 @@ In most cases hints are given or the default value listed when feasible. The fol
 
 The above will always be shown. Next are prompts that will either display or skip conditional menus based on the entries selected.
 
-7. `Do you wish to install the Proxy feature (Nginx)? (default yes)` | This determines if Nginx is installed or not. The vast majority of cases this should be selected. It is what enables shortening the base URL of Guacamole, configures HTTP and HTTPS access and more. This should only be skipped if you know what you are doing and will use an alternative solution configured manually.
+7. `Do you wish to install the Proxy feature (Nginx)? (default yes)` | This determines if Nginx is installed or not. The vast majority of cases this should be selected. It is what enables shortening the base URL of Guacamole, configures HTTP and HTTPS access and more. This should only be skipped if you know what you are doing and will use an alternative solution configured manually. See the wiki page on [Nginix Configuration](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration) for details.
 
 If yes was selected:
 * `Guacamole Server IP address or hostname (default localhost)` | This will be the hostname used in configurations.
 * `Enter the URI path, starting with / for example /guacamole` | This changes the portion of the URL for your Guacamole server after the hostname/IP/domain. This would be something like the `/guacamole/` in `http://myserver.com/guacamole/`. You could, for example, make it just `/`, like `http://myserver.com/`
-* `Use a more secure Nginx SSL configuration? (default no)` | This decides if just the base Nginx config is used or a more secure configuration. See here for details on Nginix configs in this script.
+* `Use a more secure Nginx SSL configuration? (default no)` | This decides if just the base Nginx config is used or a more secure configuration. See [here](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration) for details on Nginix configs in this script.
 
 If yes for the "more secure" config is selected:
 * `Use Forward Secrecy & DHE?` | Determines if a dhparam.pem file will be generated for forward secrecy/DHE and the Nginix SSL config is updated to include the ssl_dhparam line.
