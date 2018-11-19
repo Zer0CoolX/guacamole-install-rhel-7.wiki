@@ -32,5 +32,28 @@ The above will always be shown. Next are prompts that will either display or ski
 
 If yes was selected:
 * `Guacamole Server IP address or hostname (default localhost)` | This will be the hostname used in configurations.
+* `Enter the URI path, starting with / for example /guacamole` | This changes the portion of the URL for your Guacamole server after the hostname/IP/domain. This would be something like the `/guacamole/` in `http://myserver.com/guacamole/`. You could, for example, make it just `/`, like `http://myserver.com/`
+* `Use a more secure Nginx SSL configuration? (default no)` | This decides if just the base Nginx config is used or a more secure configuration. See here for details on Nginix configs in this script.
+
+If yes for the "more secure" config is selected:
+* `Use Forward Secrecy & DHE?` | Determines if a dhparam.pem file will be generated for forward secrecy/DHE and the Nginix SSL config is updated to include the ssl_dhparam line.
+
+If yes to DHE:
+* `Enter the DHE key-size to use.` | Determines the key size used in generating the dhparam.pem file. This seems to be more intensive than generating other "key" type files. Higher key sizes will result in noticeably longer times for generation to complete. This shouldn't deter users from using secure key strengths like 2048 or 4096, but if you are just testing the script, lower values might be desirable.
+
+8. `Do you use Let's Encrypt to create a Valid SSL Certificate?` | Determines if LetsEncrypt is used to generate a valid/trusted SSL cert or if a self-signed cert is used. LetsEncrypt certs require the box having a public IP and/or public domain name.
+
+If yes is selected:
+* `Enter a valid e-mail for let's encrypt certificate:` | The email address that will be used for generating the LetsEncrypt cert.
+* `Enter a valid domain for let's encrypt certificate (ex. gucamole.company.com)` | The domain used by the Guacamole server for access from the web.
+* `Enter the Let's Encrypt key-size to use` | The key strength used for the LetsEncrypt SSL cert. I would recommend at least 2048 if not 4096.
+
+If no was selected (for 8):
+* `Enter the Self-Signed SSL key-size to use` | The key strength to use for the self signed cert. I would recommend at least 2048 if not 4096 but this is up to the user.
+
+9. `Do you wish to install Guacamole's LDAP Extension?` | Determines if the LDAP extension is installed or not. This provides the ability to authenticate using AD credentials instead of Guacamole's user database. This presumes the AD/LDAP server is already setup and configured.
+
+If yes is selected:
+
 
 NOTE: Work in Progress 11/14/2018
