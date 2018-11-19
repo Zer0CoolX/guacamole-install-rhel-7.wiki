@@ -61,7 +61,7 @@ If yes is selected:
 * `Enter the LDAP Search-Bind-Password:` | The password for the above account.
 * `Enter the LDAP Username-Attribute (default sAMAccountName)` | Unless you have customized things heavily and know what you are doing, leave this alone/default.
 
-10. `Do you wish to install a custom Guacamole extension from a local file? (default no)` | Determines if a custom extension stored locally on the server we are running the script on is to be installed or not. This may be something like the custom login page extension/template I have mentioned on the wiki page here.
+10. `Do you wish to install a custom Guacamole extension from a local file? (default no)` | Determines if a custom extension stored locally on the server we are running the script on is to be installed or not. This may be something like the custom login page extension/template I have mentioned on the wiki page [Customizing the Apache Guacamole Login Screen](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen).
 
 If yes is selected:
 * `Enter a valid filename of the .jar extension file (Ex: myextension.jar)` | This is the file name for the custom extension. It needs to be in a .jar format and is assumed to have been created and tested prior to running this script.
