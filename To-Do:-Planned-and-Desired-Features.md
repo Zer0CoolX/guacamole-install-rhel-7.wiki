@@ -5,7 +5,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 2. Adjust the script to install Certbot from the Distro's repository instead of downloading the standalone version. This should allow for Certbot to auto-renew certs instead of requiring manual renewal every 90 days. To do this I first need the ability to test LetEncrypt/Certbot myself.
 3. Possibly alter the default Guacamole admin credentials. Maybe randomize both so they aren't easily guessed by an attacker if the default account isn't removed/disabled after install. The downside is this may make it harder for people to access the default admin account down the road if needed.
 4. ~~Remove the `iptables` portion of the script and assume `firewalld`.~~ Changed: 11/26/2018
-5. Remove checks for OS versions lower than 7.x which use old methods of activating services, etc. Basically assume version 7.x or up.
+5. ~~Remove checks for OS versions lower than 7.x which use old methods of activating services, etc. Basically assume version 7.x or up.~~ Changed: 11/26/2018
 6. Adding options to setup LDAPS (encrypted LDAP) including the proper configuration file entries and specifying the certificate to use.
 7. I would like to find a way, if possible, to get LDAP to only pull users from specific OU's without altering the LDAP organization server side. IE: if you have an OU "Users", an OU "Admins" and an OU "Service_Accounts" and dont want service accounts listed in/having access to Guacamole, to be able to specify it in some manner. Not sure if this is viable via configuration or if its simply a matter of needing to re-organize AD to better fit ones needs.
  
