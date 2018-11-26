@@ -7,7 +7,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 4. ~~Remove the `iptables` portion of the script and assume `firewalld`.~~ Changed: 11/26/2018
 5. ~~Remove checks for OS versions lower than 7.x which use old methods of activating services, etc. Basically assume version 7.x or up.~~ Changed: 11/26/2018
 6. Adding options to setup LDAPS (encrypted LDAP) including the proper configuration file entries and specifying the certificate to use.
-7. I would like to find a way, if possible, to get LDAP to only pull users from specific OU's without altering the LDAP organization server side. IE: if you have an OU "Users", an OU "Admins" and an OU "Service_Accounts" and dont want service accounts listed in/having access to Guacamole, to be able to specify it in some manner. Not sure if this is viable via configuration or if its simply a matter of needing to re-organize AD to better fit ones needs.
+7. Adding a prompt for the `ldap-user-search-filter` parameter in `guacamole.properties` to allow filtering LDAP results returned for users in Guacamole when using LDAP. This would be an LDAP query string like: `(&(objectCategory=person)(objectClass=user)(userAccountControl=512))` which would return only user accounts that are active and whos password expires.
  
 ### Things I have decided against doing in this script
 1. This script will always be for fresh installs and not updating. I may in the future develop a separate script in a separate Github repo to perform updates/upgrades.
