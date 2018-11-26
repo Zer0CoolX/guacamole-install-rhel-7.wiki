@@ -8,3 +8,4 @@ This shows all menu options set by a user with the only exception being getting 
 ### Apache Guacamole install script run progress output.
 This gif demonstrates the output on screen while running the script. This follows the options selected from the install script menus and options gif (all selected except LetsEncrypt). This gif is not in real time to make the gif shorter to watch.
 
+[guac-run.gif](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/guac-run.gif)
