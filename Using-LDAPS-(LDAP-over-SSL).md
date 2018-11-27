@@ -18,4 +18,4 @@ If "yes" selected from above:
 
 The above will accomplish two basic tasks "behind the scenes". First, it will add the `ldap-encryption-method: ssl` line to the `guacamole.properties` file. Secondly, it will run the `keytool -importcert` command to import the certificate specified into the cacerts keystore. Together, when configured properly, this should allow Apache Guacamole to authenticate using LDAPS.
 
-Note: The material in this page is still valid and should be read and followed along with the above.
+Note: The material on [LDAP Authentication](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-Authentication) is still valid and should be read and followed along with the above.
