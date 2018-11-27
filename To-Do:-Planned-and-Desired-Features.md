@@ -6,7 +6,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 3. Possibly alter the default Guacamole admin credentials. Maybe randomize both so they aren't easily guessed by an attacker if the default account isn't removed/disabled after install. The downside is this may make it harder for people to access the default admin account down the road if needed.
 4. ~~Remove the `iptables` portion of the script and assume `firewalld`.~~ Changed: 11/26/2018
 5. ~~Remove checks for OS versions lower than 7.x which use old methods of activating services, etc. Basically assume version 7.x or up.~~ Changed: 11/26/2018
-6. Adding options to setup LDAPS (encrypted LDAP) including the proper configuration file entries and specifying the certificate to use.
+6. ~~Adding options to setup LDAPS (encrypted LDAP) including the proper configuration file entries and specifying the certificate to use.~~ Added: 11/27/2018
 7. Adding a prompt for the `ldap-user-search-filter` parameter in `guacamole.properties` to allow filtering LDAP results returned for users in Guacamole when using LDAP. This would be an LDAP query string like (Example): `(&(objectCategory=person)(objectClass=user)(userAccountControl=512))` which would return only user accounts that are active and whos password expires. The prompt should allow for a manually entered LDAP query string.
  
 ### Things I have decided against doing in this script
