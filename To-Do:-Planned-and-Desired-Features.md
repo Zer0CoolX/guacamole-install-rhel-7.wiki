@@ -9,6 +9,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 6. ~~Adding options to setup LDAPS (encrypted LDAP) including the proper configuration file entries and specifying the certificate to use.~~ Added: 11/27/2018
 7. Adding a prompt for the `ldap-user-search-filter` parameter in `guacamole.properties` to allow filtering LDAP results returned for users in Guacamole when using LDAP. This would be an LDAP query string like (Example): `(&(objectCategory=person)(objectClass=user)(userAccountControl=512))` which would return only user accounts that are active and whos password expires. The prompt should allow for a manually entered LDAP query string.
 8. Considering removing the prompt to install Nginx and making it assumed, IE: always install and configure Nginx. The prompts for how to configure it would stay, but the option to run the script without installing Nginx would be removed.
+9. Possibly create a more dynamic kind of Installation Menu in which options are better grouped into sub options vs the current state of every option being visible on screen the whole time. Also allowing to change options and review current selections prior to running the script, including a confirmation to run the script.
  
 ### Things I have decided against doing in this script
 1. This script will always be for fresh installs and not updating. I may in the future develop a separate script in a separate Github repo to perform updates/upgrades.
