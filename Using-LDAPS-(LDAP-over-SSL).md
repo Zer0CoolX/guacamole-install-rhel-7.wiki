@@ -16,6 +16,6 @@ If "yes" selected from above:
 4. **Enter the full path of the dir containing the .cer certificate file (must end with / Ex: /home/me/):** | This is the full path to the above certificate file ending in a slash. The file name from 3 and this path combine to make what should be a valid full path and file name to the certificate file.
 5. **Enter the cacerts keystore password (default changeit):** | This is the password to the CA Certs keystore in JKS. The default is "changeit".
 
-The above will accomplish two basic tasks "behind the scenes". First, it will add the `ldap-encryption-method: ssl" line to the `guacamole.properties` file. Secondly, it will run the `keytool -importcert` command to import the certificate specified into the cacerts keystore. Together, when configured properly, this should allow Apache Guacamole to authenticate using LDAPS.
+The above will accomplish two basic tasks "behind the scenes". First, it will add the `ldap-encryption-method: ssl` line to the `guacamole.properties` file. Secondly, it will run the `keytool -importcert` command to import the certificate specified into the cacerts keystore. Together, when configured properly, this should allow Apache Guacamole to authenticate using LDAPS.
 
 Note: The material in this page is still valid and should be read and followed along with the above.
