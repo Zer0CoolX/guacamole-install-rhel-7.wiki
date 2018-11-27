@@ -14,7 +14,7 @@ I will try and list these in the same basic order they appear within the script 
 * **GUAC_URIPATH_DEF** - This is the default URI path used by Nginx. This is prompted for when appropriate when the script is run, this variable only changes the default value.
 * **GUACSERVER_HOSTNAME_DEF** - This is the default hostname for the prompt "Enter the Guacamole Server IP address or hostname" after having said "yes" to installing Nginx. This variable only changes the default value. The entered value is used throughout the script in the Nginx configurations and the Guacamole properties file.
 * **URLS** (comment "heading over 2 variables") - The base MySQL Connector and libjpeg-turbo URLS. Should only be changed if the URL/site for these programs changes.
-* Dirs and File Names (comment "heading over 4 variables") - These variables determine the lib directory and guacamole configuration file name which should not need to be changed. The last 2 variables set the name of the MySQL Connector and libjpeg-turbo base file names, which are also unlikely to need alteration.
+* **Dirs and File Names**(comment "heading over 4 variables") - These variables determine the lib directory and guacamole configuration file name which should not need to be changed. The last 2 variables set the name of the MySQL Connector and libjpeg-turbo base file names, which are also unlikely to need alteration.
 * **NGINX_URL** - The base url to download Nginx from, taking into account OS name, OS major version and CPU architecture. This shouldnt need to be changed.
 
 ### Source Variables
