@@ -10,7 +10,7 @@ The base Nginx config sets `ssl_ciphers` to `HIGH:!aNULL:~MD5` which is pretty l
 ```
 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
 ```
-Which should be very secure and comes from using the [Mozilla SSL Configuration Tool](https://mozilla.github.io/server-side-tls/ssl-config-generator/), with the proper selections of Nginx, Modern, the proper versions set and HSTS checked off.
+Which should be very secure and comes from using the [Mozilla SSL Configuration Tool](https://mozilla.github.io/server-side-tls/ssl-config-generator/), with the proper selections of Nginx, Modern, the proper versions set and HSTS checked.
 
 There are additional parameters, some also derived from the aforementioned tool, that improve security as well. To get a better idea of what these parameters do, I recommend reading the Nginx documentation and doing some research on the matter.
 
