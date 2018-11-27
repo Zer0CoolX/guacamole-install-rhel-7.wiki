@@ -37,9 +37,9 @@ I generally test many different combination of options, so I will list only OS n
 
 All of the below should generally work. I would recommend using the latest, tested versions of stable software for production use.
 
-* RHEL: 7.4, 7.5, 7.6
-* CentOS: 7.4, 7.5
-* Guac Src/Ver: Stable (0.9.14), Git (1.0.0)
-* MySQL Connector: 5.1.46, 5.1.47, 8.0.12, 8.0.13
-* LIBJPEG-Turbo: 1.5.3, 2.0.0, 2.0.1
-* Maven: 3.6.0
+* **RHEL:** 7.4, 7.5, 7.6
+* **CentOS:** 7.4, 7.5
+* **Guac Src/Ver:** Stable (0.9.14), Git (1.0.0)
+* **MySQL Connector:** 5.1.46, 5.1.47, 8.0.12, 8.0.13
+* **LIBJPEG-Turbo:** 1.5.3, 2.0.0, 2.0.1
+* **Maven:** 3.6.0
