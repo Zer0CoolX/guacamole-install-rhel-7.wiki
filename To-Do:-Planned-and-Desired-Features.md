@@ -11,6 +11,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 8. Considering removing the prompt to install Nginx and making it assumed, IE: always install and configure Nginx. The prompts for how to configure it would stay, but the option to run the script without installing Nginx would be removed.
 9. Possibly create a more dynamic kind of Installation Menu in which options are better grouped into sub options vs the current state of every option being visible on screen the whole time. Also allowing to change options and review current selections prior to running the script, including a confirmation to run the script.
 10. Adding options to install and configure additional extensions. This is very much a long term idea, as implementing additional extensions would take research and the means to test them. It is possible I may add all, some or none of the other extensions.
+11. Improve on the Nginx "more secure" config and get it to 100% on the 4 categories tested by Qualys SSL Labs SSL test. This will likely mean adding a few parameters to the config and adjusting ciphers, etc.
  
 ### Things I have decided against doing in this script
 1. This script will always be for fresh installs and not updating. I may in the future develop a separate script in a separate Github repo to perform updates/upgrades.
