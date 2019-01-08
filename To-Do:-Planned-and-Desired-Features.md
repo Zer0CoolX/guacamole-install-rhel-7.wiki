@@ -2,7 +2,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the sc
 
 ### Desired/Planned
 1. ~~Check for root/sudo prior to running. I would like to test for this when the script is run and back out of the script with a message to the user to run it as root/sudo.~~ Added: 11/20/2018
-2. Adjust the script to install Certbot from the Distro's repository instead of downloading the standalone version. This should allow for Certbot to auto-renew certs instead of requiring manual renewal every 90 days. To do this I first need the ability to test LetEncrypt/Certbot myself.
+2. ~~Adjust the script to install Certbot from the Distro's repository instead of downloading the standalone version. This should allow for Certbot to auto-renew certs instead of requiring manual renewal every 90 days. To do this I first need the ability to test LetEncrypt/Certbot myself.~~ Added: 1/8/2019
 3. Possibly alter the default Guacamole admin credentials. Maybe randomize both so they aren't easily guessed by an attacker if the default account isn't removed/disabled after install. The downside is this may make it harder for people to access the default admin account down the road if needed.
 4. ~~Remove the `iptables` portion of the script and assume `firewalld`.~~ Changed: 11/26/2018
 5. ~~Remove checks for OS versions lower than 7.x which use old methods of activating services, etc. Basically assume version 7.x or up.~~ Changed: 11/26/2018
