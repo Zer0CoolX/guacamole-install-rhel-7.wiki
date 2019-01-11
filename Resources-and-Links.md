@@ -6,3 +6,4 @@ This page will list as many helpful resources as I can compile for understanding
 - [Mozilla SLL Configuration Generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/). Used to help create the Nginx configs.
 - [Nginxconfig.io - Great site to generate configs](https://nginxconfig.io/) This is a bit more complex than the Mozilla tool, but also more powerful/complete.
 - [Qualys SSL Labs - SSL Server Test](https://www.ssllabs.com/ssltest/). Useful for testing the security of your Nginx/SSL configuration.
+- [Qualys SSL Labs - Server Rating Guide](https://github.com/ssllabs/research/wiki/SSL-Server-Rating-Guide). Helpful for understanding the scores provided by the test and how to accomplish higher scores overall.
