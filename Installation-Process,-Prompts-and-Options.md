@@ -45,7 +45,7 @@ If yes to DHE:
 
 If yes is selected:
 * `Enter a valid e-mail for let's encrypt certificate:` | The email address that will be used for generating the LetsEncrypt cert.
-~~* `Enter a valid domain for let's encrypt certificate (ex. gucamole.company.com)` | The domain used by the Guacamole server for access from the web.~~ Changed: 1/15/2019 Now part of the Nginx menu. Will delete this entry when I am positive the different prompts are not needed for sure.
+* ~~`Enter a valid domain for let's encrypt certificate (ex. gucamole.company.com)` | The domain used by the Guacamole server for access from the web.~~ Changed: 1/15/2019 Now part of the Nginx menu. Will delete this entry when I am positive the different prompts are not needed for sure.
 * `Enter the Let's Encrypt key-size to use` | The key strength used for the LetsEncrypt SSL cert. I would recommend at least 2048 if not 4096.
 
 If no was selected (for 8):
