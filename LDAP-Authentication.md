@@ -20,4 +20,4 @@ This AD account can now be used to administer Guacamole. If you login to Guacamo
 
 Keep in mind that the CN provided during the script needs to be an AD user with privileges to access and read from AD itself. Its advisable to create an AD account just for this purpose with a secure password.
 
-The script does not currently account for LDAPS (encrypted LDAP), though Guacamole is capable of it. Doing so will require some minor changes to `guacamole.properties` and placing the required certificate on the Guacamole server.
+The script now allows for LDAPS (encrypted LDAP), as per this [information](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Using-LDAPS-(LDAP-over-SSL)).
