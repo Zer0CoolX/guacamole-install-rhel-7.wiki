@@ -54,6 +54,7 @@ If no was selected (for 8):
 9. `Do you wish to install Guacamole's LDAP Extension?` | Determines if the LDAP extension is installed or not. This provides the ability to authenticate using AD credentials instead of Guacamole's user database. This presumes the AD/LDAP server is already setup and configured. See the wiki page [LDAP Authentication](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-Authentication) for important details and post script steps to have LDAP function properly.
 
 If yes is selected:
+
 10. `Use LDAPS instead of LDAP (Requires having the cert from the server copied locally, default: no)` | Determines if LDAPS prompts will be presented and if Guacamole will use LDAPS instead of LDAP.
 
 * `Enter the LDAP Port (default 389/636)` | This is the port LDAP uses to communicate. 389 is the default for standard LDAP. If using LDAPS (Secure LDAP via SSL) than the port is likely 636.
@@ -71,7 +72,7 @@ If yes for LDAP or LDAPS
 * `Enter the LDAP Username-Attribute (default sAMAccountName)` | Unless you have customized things heavily and know what you are doing, leave this alone/default.
 * `Enter a custom LDAP user search filter (default objectCategory=*)` | This uses LDAP query syntax to filter the number of users that are listed within Guacamole and have access to guacamole from AD/LDAP. The default is basically a catch all and can include things like machines, groups, service accounts, etc. This option can be used to exclude users from being included in Guacamole. See the wiki page for LDAPS and only set this if you have a need to, have tested your query and know it will work.
 
-10. `Do you wish to install a custom Guacamole extension from a local file? (default no)` | Determines if a custom extension stored locally on the server we are running the script on is to be installed or not. This may be something like the custom login page extension/template I have mentioned on the wiki page [Customizing the Apache Guacamole Login Screen](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen).
+11. `Do you wish to install a custom Guacamole extension from a local file? (default no)` | Determines if a custom extension stored locally on the server we are running the script on is to be installed or not. This may be something like the custom login page extension/template I have mentioned on the wiki page [Customizing the Apache Guacamole Login Screen](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen).
 
 If yes is selected:
 * `Enter a valid filename of the .jar extension file (Ex: myextension.jar)` | This is the file name for the custom extension. It needs to be in a .jar format and is assumed to have been created and tested prior to running this script.
