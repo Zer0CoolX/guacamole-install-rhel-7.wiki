@@ -54,12 +54,22 @@ If no was selected (for 8):
 9. `Do you wish to install Guacamole's LDAP Extension?` | Determines if the LDAP extension is installed or not. This provides the ability to authenticate using AD credentials instead of Guacamole's user database. This presumes the AD/LDAP server is already setup and configured. See the wiki page [LDAP Authentication](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-Authentication) for important details and post script steps to have LDAP function properly.
 
 If yes is selected:
+10. `Use LDAPS instead of LDAP (Requires having the cert from the server copied locally, default: no)` | Determines if LDAPS prompts will be presented and if Guacamole will use LDAPS instead of LDAP.
+
+* `Enter the LDAP Port (default 389/636)` | This is the port LDAP uses to communicate. 389 is the default for standard LDAP. If using LDAPS (Secure LDAP via SSL) than the port is likely 636.
+
+If yes for LDAPS:
+* `Enter a valid filename of the .cer certificate file (Ex: mycert.cer)` | The locally accessible .cer certificate file exported from the LDAP/S server. See wiki page about LDAPS for more details.
+* `Enter the full path of the dir containing the .cer certificate file (must end with / Ex: /home/me/)` | This is the local directory that the above mentioned .cer certificate file is within.
+* `Set the password for the CACert Java Keystore (default: changeit)` | This changes the password for the cacert keystore in the Java Keystore. This is later used as the password for the cacert keystore to store the .cer certificate to which facilitates LDAPS.
+
+If yes for LDAP or LDAPS
 * `Enter the LDAP Server Hostname (use the FQDN, Ex: ldaphost.domain.com)` | This is the AD/LDAP server FQDN which is basically hostname + domain.
-* `Enter the LDAP Port (default 389)` | This is the port LDAP uses to communicate. 389 is the default for standard LDAP. If using LDAPS (Secure LDAP via SSL) than the port is likely 636. Be aware if using LDAPS, you will need to modify/uncomment the guacamole.properties file line `ldap-encryption-method: ssl` and possibly take other manual steps for it to work.
 * `Enter the LDAP User-Base-DN (Ex: dc=domain,dc=com)` | This is essentially your domain in a special syntax. IE: `domain.com` becomes `dc=domain,dc=com`.
 * `Enter the LDAP Search-Bind-DN (Ex: cn=user,ou=Admins,dc=doamin,dc=com)` | This is essentially a user account, its organization unit and domain in the same special syntax. This user should have the ability to read AD/LDAP and return other users. I generally create a special user for this purpose on the AD/LDAP server called something like "guac", "guac-user" or "guac-adm" with a strong password.
 * `Enter the LDAP Search-Bind-Password:` | The password for the above account.
 * `Enter the LDAP Username-Attribute (default sAMAccountName)` | Unless you have customized things heavily and know what you are doing, leave this alone/default.
+* `Enter a custom LDAP user search filter (default objectCategory=*)` | This uses LDAP query syntax to filter the number of users that are listed within Guacamole and have access to guacamole from AD/LDAP. The default is basically a catch all and can include things like machines, groups, service accounts, etc. This option can be used to exclude users from being included in Guacamole. See the wiki page for LDAPS and only set this if you have a need to, have tested your query and know it will work.
 
 10. `Do you wish to install a custom Guacamole extension from a local file? (default no)` | Determines if a custom extension stored locally on the server we are running the script on is to be installed or not. This may be something like the custom login page extension/template I have mentioned on the wiki page [Customizing the Apache Guacamole Login Screen](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen).
 
