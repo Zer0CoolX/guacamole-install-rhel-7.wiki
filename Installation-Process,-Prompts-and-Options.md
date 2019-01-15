@@ -31,7 +31,7 @@ The above will always be shown. Next are prompts that will either display or ski
 7. `Do you wish to install the Proxy feature (Nginx)? (default yes)` | This determines if Nginx is installed or not. The vast majority of cases this should be selected. It is what enables shortening the base URL of Guacamole, configures HTTP and HTTPS access and more. This should only be skipped if you know what you are doing and will use an alternative solution configured manually. See the wiki page on [Nginix Configuration](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration) for details.
 
 If yes was selected:
-* `Guacamole Server IP address or hostname (default localhost)` | This will be the hostname used in configurations.
+* `Enter a valid hostname or public domain such as mydomain.com (default localhost)` | This will be the server_name used in the nginx configs and if it is a public domain will be the site used to access Guacamole. Typically for LAN usage with no outside/public facing domain localhost is what should be used. This will allow access to the server from the same network (LAN) using either the IP address or the hostname of the server. If the server will be internet facing, then this should be your registered public domain, like mydomain.com. In this case external (and internal) access would be granted via the domain, such as mydomain.com.
 * `Enter the URI path, starting with / for example /guacamole` | This changes the portion of the URL for your Guacamole server after the hostname/IP/domain. This would be something like the `/guacamole/` in `http://myserver.com/guacamole/`. You could, for example, make it just `/`, like `http://myserver.com/`
 * `Use a more secure Nginx SSL configuration? (default no)` | This decides if just the base Nginx config is used or a more secure configuration. See [here](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration) for details on Nginix configs in this script.
 
@@ -45,7 +45,7 @@ If yes to DHE:
 
 If yes is selected:
 * `Enter a valid e-mail for let's encrypt certificate:` | The email address that will be used for generating the LetsEncrypt cert.
-* `Enter a valid domain for let's encrypt certificate (ex. gucamole.company.com)` | The domain used by the Guacamole server for access from the web.
+~~* `Enter a valid domain for let's encrypt certificate (ex. gucamole.company.com)` | The domain used by the Guacamole server for access from the web.~~ Changed: 1/15/2019 Now part of the Nginx menu. Will delete this entry when I am positive the different prompts are not needed for sure.
 * `Enter the Let's Encrypt key-size to use` | The key strength used for the LetsEncrypt SSL cert. I would recommend at least 2048 if not 4096.
 
 If no was selected (for 8):
