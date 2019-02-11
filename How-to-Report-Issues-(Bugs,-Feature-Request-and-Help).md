@@ -5,7 +5,7 @@ There are some expectations that you must meet prior to submitting an issue. Rea
 
 ### Types of Issues
 1. Bug report - This should be used when you feel that the script has a flaw. If it is supposed to do something and does not. In other words a problem with how the script and its logic are written causing an undesirable result versus what the script is expected to do. Ex: The script says it opened the firewall on port 80 but actually does not.
-2. Feature request - This is to suggest a feature or change to the script that is not currently incorporated or planned. This for suggestions that would benefit the majority of people using the script, not a personal desire for a fringe capability. Ex: Upon completion displaying a message that says "complete!" so users know the script has finished running.
+2. Feature request - This is to suggest a feature or change to the script that is not currently incorporated or planned. This is for suggestions that would benefit the majority of people using the script, not a personal desire for a fringe capability. Ex: Upon completion displaying a message that says "complete!" so users know the script has finished running.
 3. Help request - This is to ask for help with a specific issue you are facing in implementing the script. This should be unrelated to how the script is written and instead be a product of how you are using the script. Ex: When I run the script and enter LDAP information the script completes but the web site loads to a blank page. Be aware that submitting a request for help does not mean that you will receive help.
 
 ### IMPORTANT
