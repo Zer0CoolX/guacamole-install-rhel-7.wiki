@@ -1,6 +1,6 @@
 * Home
 * Guacamole Script Info
-  * Warnings
+  * [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings)
   * Variables
   * Known-Issues
   * To-Do
