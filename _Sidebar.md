@@ -1,4 +1,4 @@
 * Home
 * Guacamole Script Info
-* * Warnings
-* * Variables
+  * Warnings
+  * Variables
