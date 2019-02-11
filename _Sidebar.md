@@ -15,6 +15,6 @@
   * Other Extensions
   * Custom Extensions
 * Help
-  * [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help))
   * Troubleshooting
+  * [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help))
   * Resources
