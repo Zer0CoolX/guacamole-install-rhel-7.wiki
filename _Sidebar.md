@@ -17,4 +17,4 @@
 * Help
   * [Troubleshooting](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Troubleshooting)
   * [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help))
-  * Resources
+  * [Resources](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Resources-and-Links)
