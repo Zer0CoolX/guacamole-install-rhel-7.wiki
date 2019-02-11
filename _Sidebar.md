@@ -4,7 +4,7 @@
   * [Variables](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Variables)
   * [Known-Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Known-Issues-and-Common-Mistakes)
   * [To-Do](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/To-Do:-Planned-and-Desired-Features)
-  * Testing Results
+  * [Testing Results](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Testing-Results)
 * Installation
   * Requirements
   * Step-by-Step Directions
