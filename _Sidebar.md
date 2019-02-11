@@ -8,7 +8,7 @@
 * Installation
   * Requirements
   * Step-by-Step Directions
-  * Logs
+  * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
 * Configuration
   * Nginx
   * LDAP
