@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki)
 * Guacamole Script Info
   * [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings)
   * Variables
