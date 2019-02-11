@@ -2,3 +2,19 @@
 * Guacamole Script Info
   * Warnings
   * Variables
+  * Known-Issues
+  * To-Do
+  * Testing Results
+* Installation
+  * Requirements
+  * Step-by-Step Directions
+  * Logs
+* Configuration
+  * Nginx
+  * LDAP
+  * Other Extensions
+  * Custom Extensions
+* Help
+  * How to Report Issues
+  * Troubleshooting
+  * Resources
