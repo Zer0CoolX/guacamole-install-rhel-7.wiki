@@ -22,4 +22,5 @@ Be sure to read the [Requirements](https://github.com/Zer0CoolX/guacamole-instal
 * If using a custom Guacamole extension, the extension must be in `.jar` file format and must be in a local folder on the server you run the script on.
 
 **Notes**
+
 Be aware that these requirements may change, without warning. As such, its important to always use the most recent version of the Apache Guacamole install script available.
