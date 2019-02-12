@@ -44,7 +44,7 @@ When "yes" is chosen for the prompt, the following ciphers are used by Nginx:
 
 These ciphers are all 256-bit or higher and are at the time of this writing the most secure ciphers available in our setup. Using these ciphers will result in the maximum security but will reduce compatibility with older OS's and browsers. Using these will allow for an A+ with a 100% score for cipher strength on the Qualys SSL Test.
 
-**Note:** Be aware that ciphers are/should be in order of preference. I have tried to place my in order of security. Some may decide to place them in order of performance, compatibility or other considerations.
+**Note:** Be aware that ciphers are/should be in order of preference. I have tried to place them in order of security. Some may decide to place them in order of performance, compatibility or other considerations.
 
 #### Other Options that Impact Security
 There are a few other options made when running the script that impact overall security and the potential score on Qualys's SSL Test.
