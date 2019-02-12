@@ -49,7 +49,7 @@ These ciphers are all 256-bit or higher and are at the time of this writing the 
 #### Other Options that Impact Security
 There are a few other options made when running the script that impact overall security and the potential score on Qualys's SSL Test.
 
-First, I need to point out that Qualys scores are only possible when using a public domain. I have also never tried to test it using a self-signed cert and should it would even run the test with one, I would expect the score to be capped to a very low grade.
+First, I need to point out that Qualys scores are only possible when using a public domain. I have also never tried to test it using a self-signed cert and should it even run the test with one, I would expect the score to be capped to a very low grade.
 
 These are the options that can further impact security and scoring:
 * Let's Encrypt key-size. The default of 4096 bits should be very secure and will be capable of 100% key exchange score in testing. A 2048 bit setting will also be secure in most use cases and will be capable of a 90% key exchange score. I do not recommend lower than 2048 bit and have not tested higher than 4096 bit.
