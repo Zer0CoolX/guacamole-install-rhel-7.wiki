@@ -13,7 +13,7 @@
   * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
   * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
   * [Other Extensions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Other-Extensions)
-  * Custom Extension (Login Screen)
+  * [Custom Extension (Customize Login Screen)](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen)
 * Help
   * [Troubleshooting](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Troubleshooting)
   * [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help))
