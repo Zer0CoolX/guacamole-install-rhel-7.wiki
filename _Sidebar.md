@@ -10,7 +10,7 @@
   * Step-by-Step Directions
   * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
 * Configuration
-  * Nginx
+  * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
   * LDAP
   * Other Extensions
   * Custom Extensions
