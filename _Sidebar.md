@@ -11,7 +11,7 @@
   * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
 * Configuration
   * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
-  * LDAP
+  * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
   * Other Extensions
   * Custom Extensions
 * Help
