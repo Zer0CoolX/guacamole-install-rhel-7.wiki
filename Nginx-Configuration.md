@@ -32,7 +32,7 @@ The Apache Guacamole install script has two (2) basic levels of security, the de
 * `access_log` and `error_log` are set so that Nginx can keep logs that can help with troubleshooting or audits.
 
 #### Nginx Cipher Settings
-There is a prompt when running the script to "Use only >= 256-bit SSL ciphers...". The default response is "no" When "no" is selected, the following ciphers are used by Nginx:
+There is a prompt when running the script to "Use only >= 256-bit SSL ciphers...". The default response is "no". When "no" is selected, the following ciphers are used by Nginx:
 
 ```ssl_ciphers 'TLS13-CHACHA20-POLY1305-SHA256:TLS13-AES-256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256'```
 
