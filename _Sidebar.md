@@ -6,7 +6,7 @@
   * [To-Do](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/To-Do:-Planned-and-Desired-Features)
   * [Testing Results](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Testing-Results)
 * Installation
-  * Requirements
+  * [Requirements](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Requirements)
   * Step-by-Step Directions
   * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
 * Configuration
