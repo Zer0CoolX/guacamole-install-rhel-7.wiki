@@ -133,6 +133,8 @@ If "yes" was selected then the following choices are present:
 
 **Note:** If the filename and/or path given are not correct the script will prompt again for it. Be sure prior to running the script that you know the correct file name and full path.
 
+![Step 7 - Custom Extension](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%207%20Cust%20Ext.gif)
+
 # Summary Menus
 The "Summary Menu" is the main menu for the summary menus. Each category of menus from the "Options" menus is listed here. This menu serves 2 purposes:
 
