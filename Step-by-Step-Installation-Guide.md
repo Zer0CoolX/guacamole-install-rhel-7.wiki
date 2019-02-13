@@ -41,7 +41,7 @@ Make the guac-install.sh script executable:
 
 If planning to use LDAPS via the Guacamole LDAP extension, also download/copy the certificate file (`.cer` type) from the AD/LDAP server and take note of its file name and full path. Further directions on how to configure LDAPS can be found on the [LDAP or LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication#using-ldaps-ldap-over-ssl) wiki page.
 
-![Step 1 - Downloading]("<path>/Guac Download and Run.gif")
+![Step 1 - Downloading](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%20Download%20and%20Run.gif)
 
 # Run the Apache Guacamole Install Script
 Run the script as sudo/root from the directory it is in:
