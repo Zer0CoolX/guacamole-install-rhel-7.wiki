@@ -5,7 +5,7 @@ This essentially leads to a configuration in which LDAP is used to store/verify 
 
 It is assumed that the AD/LDAP server is already properly setup and that a user/service account has already been configured with permissions to view/read entities within AD/LDAP as this user will be used by Apache Guacamole to pull in all other users and allow them to sign-in to Guacamole.
 
-### LDAP Parameters
+### LDAP Parameters (gif at the bottom of this page)
 The script will prompt for a handful of parameters used to configure AD/LDAP authentication. The very first prompt will ask "Use LDAPS instead of LDAP...". For now we are going to skip that option and presume the default answer of "no". Further information on using LDAPS can be found under the "Using LDAPS (LDAP over SSL)" heading lower on this page.
 
 Thse are the prompts further explained for a standard AD/LDAP configuration:
@@ -58,3 +58,5 @@ Most issues with the LDAP extension for Guacamole are configuration issues that 
 
 * [ADExplorer](https://docs.microsoft.com/en-us/sysinternals/downloads/adexplorer). This tool connects to AD/LDAP from a Windows machine and provides the ability to view the AD/LDAP tree. It also has the ability to create and test LDAP queries providing the exact LDAP query string. It can be used to confirm paths to users, OU's, etc. It can help create and confirm query strings.
 * `ldp.exe` which is part of RSAT from Microsoft. This is a windows tool to test connecting to AD/LDAP. More specifically, it has the option to specify the port and if SSL should be used (LDAPS). Good for verifying the server name, port and if LDAPS is working.
+
+![LDAP Configuration](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%206_1%20LDAP.gif)
