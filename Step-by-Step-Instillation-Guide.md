@@ -1,5 +1,5 @@
 ## Installing Apache Guacamole
-This page will provide a step-by-step directions along with screenshots and/or gifs when approriate demonstrating usage of the Apache Guacamole installation script. Be sure to read and review all the documentation in the repo prior to attempting to use the script. Its especially important to have read and reviewed the [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings), [Variables](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Variables) and [Requirements](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Requirements) among other documentation. The [README](https://github.com/Zer0CoolX/guacamole-install-rhel) also provides some important information.
+This page will provide a step-by-step directions along with screenshots and/or gifs when appropriate demonstrating usage of the Apache Guacamole installation script. Be sure to read and review all the documentation in the repo prior to attempting to use the script. Its especially important to have read and reviewed the [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings), [Variables](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Variables) and [Requirements](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Requirements) among other documentation. The [README](https://github.com/Zer0CoolX/guacamole-install-rhel) also provides some important information.
 
 **WARNING: It is highly recommended to test this script in a dev/test environment prior to using it in a production setting!**
 
@@ -11,14 +11,14 @@ The script presents options in sets, which I will refer to as "menu(s)". There a
 
 Regardless, all of the menus share common headers/titles:
 
-* The first 2 lines at the top are always used as a title of sorts to represent that what is being run is the "Guacamole Instllation Script" and the subtitle which reads "Guacamole Remote Desktop Gateway"
-* The next line is a dynamic title letting the user know what menu we are currently on. This may state something like "Database and JKS Menu" to represent that the current menu is related to database and Java Keystroe options. It may instead read "Database Summary", in which case its a menu summarizing choices perviously made in related to the database, along with an option to make changes to those options.
+* The first 2 lines at the top are always used as a title of sorts to represent that what is being run is the "Guacamole Installation Script" and the subtitle which reads "Guacamole Remote Desktop Gateway"
+* The next line is a dynamic title letting the user know what menu we are currently on. This may state something like "Database and JKS Menu" to represent that the current menu is related to database and Java Keystroe options. It may instead read "Database Summary", in which case its a menu summarizing choices previously made in related to the database, along with an option to make changes to those options.
 * Following is a line automatically populated with the OS name, major version and arch. This may state something like "CentOS 7 x86_64".
-* The last line typically displays the source of the Guacamole instllation, either stable release or git. The exception to this is explained in step 3 below.
+* The last line typically displays the source of the Guacamole installation, either stable release or git. The exception to this is explained in step 3 below.
 
 Once the option to run the script is selected, information will be displayed on screen to give an idea of progress and what stage the script is currently on. There are two (2) possible points within this period in which human input is required.
 
-* Java Keystore setup. This is always required regardles sof options selected. More details on this specific step can be found below.
+* Java Keystore setup. This is always required regardless of options selected. More details on this specific step can be found below.
 * Self-signed cert Wizard. This is only displayed/required when selecting a self-signed cert. More details provided below.
 
 When complete, Apache Guacamole should be ready to use. I would recommend doing a quick check by loading the web page, logging in and verifying selected options. I would highly recommend rebooting the Guacamole server to ensure that all required services start as expected and that any updates applied by the script are complete.
@@ -52,7 +52,7 @@ The script is able to install from a stable release version or direct from the A
 ## 2. Database and JKS Menu
 The menu presents 3 prompts explained below:
 
-1. "Enter the Guacamole DB name". The name of the database in mariaDB used to sotre all the information Guacamole needs. It could be named virtually anything, but I would recommend giving it a name that clearly represents what it is. Generally speaking, the default value should accomplish this.
+1. "Enter the Guacamole DB name". The name of the database in mariaDB used to store all the information Guacamole needs. It could be named virtually anything, but I would recommend giving it a name that clearly represents what it is. Generally speaking, the default value should accomplish this.
 2. "Enter the Guacamole DB username". The name of the user whom will have access assigned to utilize the database above on Guacamole's behalf.
 3. "Enter the Java KeyStore key-size to use". This is the size in bits to use for the JKS keystore related to Guacamole. The default is 4096 (bit) and should provide a high level of security. 2048 (bit) is likely secure enough. I would not recommend anything lower than 2048 and have not tested with anything greater than 4096.
 
@@ -75,21 +75,21 @@ Options in this menu determine what type of SSL certificate is used, if any. The
 3. "None". This option will skip the Let's Encrypt and Self-signed cert. It will make Guacamole accessible via HTTP only (instead of forcing it to use HTTPS), and comment out parameters in the `/etc/nginx.conf.d/guacamole.conf` and `/etc/nginx.conf.d/guacamole_ssl.conf` files related to SSL certs. The only reason to use this option is to configure SSL manually, if for example using a cert other than one from Let's Encrypt or self-signed. This should only be used if you know what you are doing and intend to configure HTTPS/SSL yourself.
 
 ### 4.1 LetsEncrypt Menu
-The "LetsEncrypt Menu" is a conditional menu only diplsayed if the "LetsEncrypt" (1) option from the prior menu (4) was selected. It is used to set the parameters used by the script to generate a valid SSL cert using LetsEncrypt/certbot. The following options are presented by this menu:
+The "LetsEncrypt Menu" is a conditional menu only displayed if the "LetsEncrypt" (1) option from the prior menu (4) was selected. It is used to set the parameters used by the script to generate a valid SSL cert using LetsEncrypt/certbot. The following options are presented by this menu:
 
 1. "Enter a valid e-mail address for a Let's Encrypt SSL certificate". This is an email address Let's Encrypt will use to send important account notifications like if a certificate is about to expire.
 2. "Enter the Let's Encrypt key-size to use". This is the key-size of the SSL certificate provided by Let's Encrypt. The default for this script is set to 4096 (bit) which should be very secure. 2048 (bit) should provide reasonable security for most use cases. I would not recommend lower than 2048 and have not tested higher than 4096 bit. If unsure leave at the default.
-3. "Use OCSP Stapling". Detemrines if OCSP stapling is set on the certificate and in the Nginx configurations. I highly recommend using this unless you have  aspecific reason not to.
+3. "Use OCSP Stapling". Determines if OCSP stapling is set on the certificate and in the Nginx configurations. I highly recommend using this unless you have a specific reason not to.
 
 ### 4.2 Self-signed SSL Certificate Menu
-The "Self-signed SSL Certificate Menu" is a conditional menu only diplsayed if the "Self-signed" (2) option from the prior menu (4) was selected. It is used to set the parameters used by the script to generate a self-signed SSL cert using openssl. A single parameter is presented in this menu:
+The "Self-signed SSL Certificate Menu" is a conditional menu only displayed if the "Self-signed" (2) option from the prior menu (4) was selected. It is used to set the parameters used by the script to generate a self-signed SSL cert using openssl. A single parameter is presented in this menu:
 
-1. "Enter the Self-Signed SSL key-size to use". The key-size of the self-signed SSL certificate generated by openssl. The default of 4096 (bit) should be reasonable for most uses. 2048 (bit) should be relatively strong as well. As the self-signed cert option should not be used for publicly facing Guacamole implementations, the key-size used is of less importance here than with the equivlent Let's Encrypt option. Even if it was used across the internet, the certificate would not be trusted by clients. I would, however, still recommend using the default value or no lower than 2048.
+1. "Enter the Self-Signed SSL key-size to use". The key-size of the self-signed SSL certificate generated by openssl. The default of 4096 (bit) should be reasonable for most uses. 2048 (bit) should be relatively strong as well. As the self-signed cert option should not be used for publicly facing Guacamole implementations, the key-size used is of less importance here than with the equivalent Let's Encrypt option. Even if it was used across the internet, the certificate would not be trusted by clients. I would, however, still recommend using the default value or no lower than 2048.
 
 ## 5. Nginx Menu
-The Nginx menu presents a few important but not nessarily intuitive options to set. The options are as follows:
+The Nginx menu presents a few important but not necessarily intuitive options to set. The options are as follows:
 
-1. "Enter a valid hostname or public domain name such as mydomain.com". What gets entered here depends on if the Guacamole server will use a public domain or only be accessible on the local network. If using a public domain, for ex: `mydomain.com` then that should be entered here (notice there is no "http://" preceeding the domain). If this is being used locally the default value of `localhost` should typically be used. Alternatives may be the IP address of the Guacamole server or its LAN hostname. I recommend sticking with `localhost` if not using a public domain.
+1. "Enter a valid hostname or public domain name such as mydomain.com". What gets entered here depends on if the Guacamole server will use a public domain or only be accessible on the local network. If using a public domain, for ex: `mydomain.com` then that should be entered here (notice there is no "http://" preceding the domain). If this is being used locally the default value of `localhost` should typically be used. Alternatives may be the IP address of the Guacamole server or its LAN hostname. I recommend sticking with `localhost` if not using a public domain.
 2. "Enter the URI path, starting and ending with / for example /guacamole/". To overly simplify, the URI path is the part of the URL to open the Guacamole web site after the domain name. The default (typically used by Guacamole) for example would be something like `https://mydomain.com/guacamole/`. If you instead want it to just be `https://mydomain.com` then you would enter `/` as the URI path. If you wanted to customize the URI to be `https://mydomain.com/customuri/` then you would set this to `/customuri/`. `/` is the default set in this script.
 3. "Use only >= 256-bit SSL ciphers (More secure, less compatible)". This option allows using more secure, 256-bit or greater ciphers only, at the expense of compatibility with older OS's and browsers. For more details see the wiki page on [Nginx Configuration](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration#nginx-cipher-settings). I would recommend using "yes" only if you know all clients connecting are using "modern" OS's and browsers. If compatibility is a concern stick with "no".
 
@@ -98,7 +98,7 @@ Provides the option to install/configure standard Guacamole extensions or not. I
 
 Guacamole extensions can be selected from this menu by their number. This menu works as a toggle. A selected extension will display a `+` between the number and ")". To toggle an extension enter its number in the menu and press enter. Multiple extensions can be selected. When all desired extensions are selected, do not enter a number and hit enter while the response to the prompt is blank. Doing so will then lead to a submenu for each extension. 
 
-At present the only Guacamole extension the script is able to setup and configure is the LDAP extension. All others are placeholders until I am able to add them to the script and test them properly. Please see the [Other Extesnions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Other-Extensions) wiki page for details.
+At present the only Guacamole extension the script is able to setup and configure is the LDAP extension. All others are placeholders until I am able to add them to the script and test them properly. Please see the [Other Extensions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Other-Extensions) wiki page for details.
 
 The options are as follows:
 
@@ -131,7 +131,7 @@ The "Summary Menu" is the main menu for the summary menus. Each category of menu
 * Allowing review and modification of choices made before running the script.
 * Providing a way to run, start from the beginning of the prompts or to cancel the script.
 
-I recomend carefully reviewing the choices made prior to running the script. This is important not only to make sure choices are accurate/correct, but in case one needs to record information like credentials, database names, etc. for safe keeping.
+I recommend carefully reviewing the choices made prior to running the script. This is important not only to make sure choices are accurate/correct, but in case one needs to record information like credentials, database names, etc. for safe keeping.
 
 **WARNING**
 Be aware that most categories offer options to change the entries, plural. If for example, you wanted to change the database username, electing to make changes to the "Database and JKS" selections would result in **ALL** settings within this menu being erased and requiring them to be re-entered. In other words, its not possible to alter a single parameter within a menu, only selections made on a per menu category basis.
@@ -140,7 +140,7 @@ Be aware that most categories offer options to change the entries, plural. If fo
 Provides a summary of all the choices made from the "Database and JKS" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Database and JKS" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
 
 ## 2. Passwords
-Summerizes the passwords entered in the "Passwords" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Passwords" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
+Summarizes the passwords entered in the "Passwords" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Passwords" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
 
 ## 3. SSL Certificate
 Displays the type of certificate previously selected and the parameters entered for it. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "SSL Certificates Type" options menu to re-select the desired SSL certificate type followed by the applicable sub menu for that certificate types parameters and then return to the Summary Menu (main menu).
@@ -149,18 +149,18 @@ Displays the type of certificate previously selected and the parameters entered 
 Lists the parameters selected from the "Nginx" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Passwords" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
 
 ## 5. Standard Extensions
-This sumarry menu is used to view if standard extensions where elected to be installed folowed by three (3) options as follows:
+This summary menu is used to view if standard extensions where elected to be installed followed by three (3) options as follows:
 
-1. "View/change selected extensions and their settings". This will display a sub menu listing a count of the standard extensions selected followed by a list of options for only the extensions previously selected. It is from this option that a user can review what extensions are set to be used, their paramters and the ability to make changes to the configuration on a per extension basis.
-2. "Change if extensions are installed and if so which". Provides a mechanism to elect to install no standard extensions or to select/re-select which to install. Be aware that using this option to add/remove extensions from the existing selections will rquire re-selecting **AND** reconfiguring all of the desired extensions. So if, for example, you had previously selected the LDAP extension and entered its parameters and then chose this option to add another extension as well, you will need to select LDAP and re-enter all of its configuration information again.
+1. "View/change selected extensions and their settings". This will display a sub menu listing a count of the standard extensions selected followed by a list of options for only the extensions previously selected. It is from this option that a user can review what extensions are set to be used, their parameters and the ability to make changes to the configuration on a per extension basis.
+2. "Change if extensions are installed and if so which". Provides a mechanism to elect to install no standard extensions or to select/re-select which to install. Be aware that using this option to add/remove extensions from the existing selections will require re-selecting **AND** re-configuring all of the desired extensions. So if, for example, you had previously selected the LDAP extension and entered its parameters and then chose this option to add another extension as well, you will need to select LDAP and re-enter all of its configuration information again.
 3. "Return to the Summary menu". Simply returns to the main Summary menu.
 
 ### 5.1 View/change selected extensions and their settings
-To further explain how this sub menu works, if a user previously selected to install "LADP", "Duo" and "RADIUS" extensions then this menu would display numebred options for each. It will not display extensions that had not been sleected via the "Standard Guacamole Extensions" options menu.
+To further explain how this sub menu works, if a user previously selected to install "LADP", "Duo" and "RADIUS" extensions then this menu would display numbered options for each. It will not display extensions that had not been selected via the "Standard Guacamole Extensions" options menu.
 
-These menus will only allow altering parameters for previously selected extentions and does not provide the means to include additional extensions, exclude specific previously selected extentions nor decline installing standard extensions alltogether. To do so would require using the second (2) option from the "Standard Extensions" summary menu (5).
+These menus will only allow altering parameters for previously selected extensions and does not provide the means to include additional extensions, exclude specific previously selected extensions nor decline installing standard extensions altogether. To do so would require using the second (2) option from the "Standard Extensions" summary menu (5).
 
-Each entry for an extension will dipslay a summary menu for the parameters of that extension and the option to return to this menu (5.1) or like previous summary menus, the ability to change configuration options for the given extension. This will not affect any other extesnions/parameters outside of those for a given extension. If electing to change the parameters for an extension (entering "yes"), the menu will proceed to the applicable extension menu and then return to the "Standard Extentions" summary menu. If entering "no" then the user is returned to the "View/change selected extensions and their settings" submenu (5.1).
+Each entry for an extension will display a summary menu for the parameters of that extension and the option to return to this menu (5.1) or like previous summary menus, the ability to change configuration options for the given extension. This will not affect any other extensions/parameters outside of those for a given extension. If electing to change the parameters for an extension (entering "yes"), the menu will proceed to the applicable extension menu and then return to the "Standard Extensions" summary menu. If entering "no" then the user is returned to the "View/change selected extensions and their settings" submenu (5.1).
 
 The last option listed will read "Return to Standard Extension Summary" which will return to the "Standard Extensions" summary menu (5).
 
@@ -168,12 +168,12 @@ The last option listed will read "Return to Standard Extension Summary" which wi
 To elaborate on this option, it is meant to provide a means to change the election to install any standard extensions and/or to change which standard extensions to include.
 
 **WARNING**
-This option will erase the inclusion of **AND** parameters for **ALL** standard extentions. Long story short, if you previously selected 3 extensions and use this option to add a 4th, you will need to also include the previous 3 in the selection of extentions **AND** configure all extentions. 
+This option will erase the inclusion of **AND** parameters for **ALL** standard extensions. Long story short, if you previously selected 3 extensions and use this option to add a 4th, you will need to also include the previous 3 in the selection of extensions **AND** configure all extensions. 
 
 Selecting this menu entry will go to the "Standard Guacamole Extensions" options menu, prompting if standard extensions should be installed or not. Selecting "no" will return to the Summary Menu (main menu). Selecting "yes" will proceed to the list of extensions to chose from, followed by the applicable menus for each extensions parameters and then return to the Summary Menu (main menu).
 
 ## 6. Custom Extension
-Displays if installing a custom extension was elected. If so, it displays the paramters for the custom extension. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Custom Extension" options menu to re-select if a custom extension is to be install, entering the desired parameters (if "yes") and then return to the Summary Menu (main menu).
+Displays if installing a custom extension was elected. If so, it displays the parameters for the custom extension. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Custom Extension" options menu to re-select if a custom extension is to be install, entering the desired parameters (if "yes") and then return to the Summary Menu (main menu).
 
 ## 7. Accept and Run Installation
 This option is used to run the Apache Guacamole install script after all choices have been made and reviewed. The point of no return...
@@ -182,25 +182,25 @@ This option is used to run the Apache Guacamole install script after all choices
 This option allows starting the script all over, fresh, from the first prompt. This is useful if you want to change the source of the install (stable vs git) or feel that starting with a clean slate would be faster then using the summary menus to correct entries. Of course in using this option, all previously entered choices are lost.
 
 ## 9. Cancel and Exit Script
-Provides a means to stop and exit the script without making any changes to the server. This is the most graceful way to exit the script without it commiting any changes to the machine. Of course in using this option, all previously entered choices are lost. The script can be manually ran again by starting with the command to run the script.
+Provides a means to stop and exit the script without making any changes to the server. This is the most graceful way to exit the script without it committing any changes to the machine. Of course in using this option, all previously entered choices are lost. The script can be manually ran again by starting with the command to run the script.
 
 # Completion
-After using "Accept and Run Install" (7), the script will run. During this time it will provide a summary of the steps and activities it is currently going through. As mentioned in the Preface section of this page, there is at least one point (and potnetially a second when specific selections are made) that will require human input to proceed.
+After using "Accept and Run Install" (7), the script will run. During this time it will provide a summary of the steps and activities it is currently going through. As mentioned in the Preface section of this page, there is at least one point (and potentially a second when specific selections are made) that will require human input to proceed.
 
-This output is not a complete dump of everything occuring, but instead a currated summary of events. This makes it easy to tell that the script is running/working and should it fail to generally give an idea at which stage it stopped.
+This output is not a complete dump of everything occurring, but instead a curated summary of events. This makes it easy to tell that the script is running/working and should it fail to generally give an idea at which stage it stopped.
 
 When run successfully and finished, a series of completion messages are displayed to make it clear the process is complete. This includes important information like:
 
 * Path and name of the log file created by the script.
 * What URL to open/manage Apache Guacamole from.
-* Recomendations to update the default admin account and reboot the server.
+* Recommendations to update the default admin account and reboot the server.
 * Point of contact information (based on the `ADM_POC` variable) in case the person running the script was not the person who acquired/customized it for use, should anything go wrong.
 
 In line with the recommendation messages, the first thing to do is check the URL and ensure the login page loads. If it does not work review and work from the information in the wiki pages [Troubleshooting](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Troubleshooting), [Known-Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Known-Issues-and-Common-Mistakes) and [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help)).
 
 First, ensure that the server is available via its public domain, hostname or IP based on what selections you made in the script. Verify that infrastructure is properly setup to support the configuration (for example ports forwarded, public domain points to the correct public/WAN IP, etc.) and that the configuration itself is correct in both the information and syntax required.
 
-Presuming the login page loads, login with the default credentials and immediatly add a new user with a secure password and admin rights. If using LDAP/LDAPS, follow these [Important Manual Steps](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication#important-manual-steps) for setting up an AD/LDAP user with admin rights. After creating a new admin user (and confirming the account works), I recommend either disabling or deleting the default admin account. If you intend to keep it active, change the default password at least.
+Presuming the login page loads, login with the default credentials and immediately add a new user with a secure password and admin rights. If using LDAP/LDAPS, follow these [Important Manual Steps](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication#important-manual-steps) for setting up an AD/LDAP user with admin rights. After creating a new admin user (and confirming the account works), I recommend either disabling or deleting the default admin account. If you intend to keep it active, change the default password at least.
 
 I would recommend before investing time to setup user permissions, connections, etc. to confirm that all selections are functioning as expected. Extensions, authentication, HTTPS/SSL, etc. Once satisfied these work I highly recommend rebooting the server before setting up Guacamole for use.
 
