@@ -9,6 +9,10 @@ The script presents options in sets, which I will refer to as "menu(s)". There a
 1. Options Menu's (or just menu). These are the menus we see first when running the script and their purpose is to take user input for given options.
 2. Summary Menu's. These menus are visible after completing the option style menus. The purpose of which is to review selections, make changes and run, restart or cancel the script.
 
+When an option/prompt displays a default value, for ex:
+> Enter the Guacamole DB name (default guac_db)
+Pressing Enter without typing a response to the prompt will use the default value. In the above example, pressing enter at the empty prompt will use the value `guac_db` as if it was typed in as a response. 
+
 Regardless, all of the menus share common headers/titles:
 
 * The first 2 lines at the top are always used as a title of sorts to represent that what is being run is the "Guacamole Installation Script" and the subtitle which reads "Guacamole Remote Desktop Gateway"
