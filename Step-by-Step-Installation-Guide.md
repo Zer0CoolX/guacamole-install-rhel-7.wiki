@@ -149,14 +149,22 @@ Be aware that most categories offer options to change the entries, plural. If fo
 ## 1. Database
 Provides a summary of all the choices made from the "Database and JKS" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Database and JKS" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
 
+![Db Summary](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac_sum%201%20DB.gif)
+
 ## 2. Passwords
 Summarizes the passwords entered in the "Passwords" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Passwords" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
+
+![Passwords Summary](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac_sum%202%20Passwords.gif)
 
 ## 3. SSL Certificate
 Displays the type of certificate previously selected and the parameters entered for it. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "SSL Certificates Type" options menu to re-select the desired SSL certificate type followed by the applicable sub menu for that certificate types parameters and then return to the Summary Menu (main menu).
 
+![Cert Summary](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac_sum%203%20Cert.gif)
+
 ## 4. Nginx
 Lists the parameters selected from the "Nginx" menu. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Passwords" options menu to re-select the desired parameters and then return to the Summary Menu (main menu).
+
+![Nginx Summary](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac_sum%204%20Nginx.gif)
 
 ## 5. Standard Extensions
 This summary menu is used to view if standard extensions where elected to be installed followed by three (3) options as follows:
@@ -184,6 +192,8 @@ Selecting this menu entry will go to the "Standard Guacamole Extensions" options
 
 ## 6. Custom Extension
 Displays if installing a custom extension was elected. If so, it displays the parameters for the custom extension. The only prompt provided asks if the user wants to change the displayed parameters. The default answer is "no" and will return to the main Summary Menu. Pressing "yes" will proceed to the "Custom Extension" options menu to re-select if a custom extension is to be install, entering the desired parameters (if "yes") and then return to the Summary Menu (main menu).
+
+![Custom Ext Summary](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac_sum%206%20Cust%20Ext.gif)
 
 ## 7. Accept and Run Installation
 This option is used to run the Apache Guacamole install script after all choices have been made and reviewed. The point of no return...
