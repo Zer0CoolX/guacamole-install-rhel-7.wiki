@@ -18,7 +18,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the Ap
 
 ### Abandoned Ideas
 1. ~~Offering the option to compile Nginx with the ability to use TLS 1.3. Will require acquiring the nginx.src.rpm, altering the nginx.spec file and pointing it to the source for openssl 1.1.1+ acquired via a tar.gz. Then building and installing Nginx from the generated rpm. Trying to see if there is a good way to do this AND make updating Nginx easy/possible since its not coming from a repo/yum this way.~~ Note: 1/11/2019 I will not be pursuing this. The effort is simply not worth the reward. On the other hand, doing this would mean not getting updates via official repos...actually it means the only updates would be manual rebuilds of Nginx. Its likely better to just wait for RHEL/CentOS to officially include newer versions of OpenSSL and Nginx with support for TLS 1.3 baked in.
-2. ~~Alter the default Guacamole admin credentials. ~~ Note: 2/11/2019 I have decided against this. The effort required to do this is not worth the small, potential benefit that could be offset by the issues it could cuase. This will be left up to the user to be responsible for.
+2. ~~Alter the default Guacamole admin credentials.~~ Note: 2/11/2019 I have decided against this. The effort required to do this is not worth the small, potential benefit that could be offset by the issues it could cuase. This will be left up to the user to be responsible for.
  
 ### Things I have decided against doing in this script
 1. This script will always be for fresh installs and not updating. I may in the future develop a separate script in a separate Github repo to perform updates/upgrades.
