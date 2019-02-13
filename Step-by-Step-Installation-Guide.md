@@ -11,6 +11,7 @@ The script presents options in sets, which I will refer to as "menu(s)". There a
 
 When an option/prompt displays a default value, for ex:
 > Enter the Guacamole DB name (default guac_db)
+
 Pressing Enter without typing a response to the prompt will use the default value. In the above example, pressing enter at the empty prompt will use the value `guac_db` as if it was typed in as a response. 
 
 Regardless, all of the menus share common headers/titles:
