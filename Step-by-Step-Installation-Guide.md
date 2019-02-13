@@ -61,7 +61,7 @@ The menu presents 3 prompts explained below:
 2. "Enter the Guacamole DB username". The name of the user whom will have access assigned to utilize the database above on Guacamole's behalf.
 3. "Enter the Java KeyStore key-size to use". This is the size in bits to use for the JKS keystore related to Guacamole. The default is 4096 (bit) and should provide a high level of security. 2048 (bit) is likely secure enough. I would not recommend anything lower than 2048 and have not tested with anything greater than 4096.
 
-![Step 2 - DB and JKS]("<path>/Guac 2 DB.gif")
+![Step 2 - DB and JKS](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%202%20DB.gif)
 
 ## 3. Passwords Menu
 This menu is used to set passwords for the Database and JKS from the prior menu.
@@ -70,7 +70,7 @@ This menu is used to set passwords for the Database and JKS from the prior menu.
 2. "Enter the Guacamole DB password". Sets the password for the database named in step 1 of the prior menu. While not needed on a regular basis, its likely a good idea to set this to something that will be remembered should it ever be required later on.
 3. "Enter the Guacamole Java KeyStore password". Sets the password to the Java Keystore used by Guacamole. While not needed on a regular basis, its likely a good idea to set this to something that will be remembered should it ever be required later on.
 
-![Step 3 - Passwords]("<path>/Guac 3 Passwords.gif")
+![Step 3 - Passwords](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%203%20Passwords.gif)
 
 ## 4. SSL Certificate Type Menu
 Options in this menu determine what type of SSL certificate is used, if any. The following 3 options are provided. To select an option in the prompt, enter the number of the option and press enter.
@@ -98,6 +98,8 @@ The Nginx menu presents a few important but not necessarily intuitive options to
 2. "Enter the URI path, starting and ending with / for example /guacamole/". To overly simplify, the URI path is the part of the URL to open the Guacamole web site after the domain name. The default (typically used by Guacamole) for example would be something like `https://mydomain.com/guacamole/`. If you instead want it to just be `https://mydomain.com` then you would enter `/` as the URI path. If you wanted to customize the URI to be `https://mydomain.com/customuri/` then you would set this to `/customuri/`. `/` is the default set in this script.
 3. "Use only >= 256-bit SSL ciphers (More secure, less compatible)". This option allows using more secure, 256-bit or greater ciphers only, at the expense of compatibility with older OS's and browsers. For more details see the wiki page on [Nginx Configuration](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration#nginx-cipher-settings). I would recommend using "yes" only if you know all clients connecting are using "modern" OS's and browsers. If compatibility is a concern stick with "no".
 
+![Step 5 - Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%205%20Nginx.gif)
+
 ## 6. Standard Guacamole Extensions
 Provides the option to install/configure standard Guacamole extensions or not. If "yes" is selected, the menu displays options for what standard extensions to use/configure. Otherwise the menu for (7) below is displayed.
 
@@ -117,6 +119,7 @@ The options are as follows:
 Of the above, all are used as a means of authentication except TOTP (2) and Duo (3), which are used for two-factor authentication, sometimes referred to as 2FA.
 
 ### 6.1 LDAP
+See the wiki page [LDAP or LDAPS Authentication](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication) for details on the prompts and info about configuration.
 
 ## 7. Custom Extension Menu
 Prompts if a custom extension should be installed and if so provides options for using it. I have only tested this with my [Apache Guacamole Login Screen Customization extension](https://github.com/Zer0CoolX/guacamole-customize-loginscreen-extension). This option allows adding a local `.jar` Guacamole extension file from the script to setup. The Apache Guacamole install script will move the `.jar` extension to the proper folder for Guacamole to use it and set the proper SEL context for it. If the custom extension requires parameters to be configured this would need to be done manually before or after running the script with this option.
