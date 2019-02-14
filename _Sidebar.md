@@ -1,7 +1,7 @@
 * [Home](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki)
 * Guacamole Script Info
   * [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings)
-  * [Guacamole Install Script Features](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Guacamole-Install-Script-Features)
+  * [Script Features](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Guacamole-Install-Script-Features)
   * [Variables](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Variables)
   * [Known-Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Known-Issues-and-Common-Mistakes)
   * [To-Do](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/To-Do:-Planned-and-Desired-Features)
