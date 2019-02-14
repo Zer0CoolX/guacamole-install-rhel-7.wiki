@@ -29,15 +29,15 @@ If I am able to get to the site, the login page loads and login without error I 
 3. I have not tried bare metal installations, as all the testing is done within VM's. I so far have only tested within ESXi and KVM.
 
 ### Results
-Last revised: 1/28/2019
+Last revised: 2/14/2019
 
 I test using the latest, stable release of given software. I will be listing OS name/version, Guacamole version, MySQL connector, libjpeg-turbo and Maven. The below should work, I would recommend using the latest, tested and stable software for production use.
 
 * **RHEL:** 7.6
 * **CentOS:** 7.6
 * **Guac Ver:** Stable 1.0.0
-* **MySQL Connector:** 8.0.13
-* **LIBJPEG-Turbo:** 2.0.1
+* **MySQL Connector:** 8.0.15
+* **LIBJPEG-Turbo:** 2.0.2
 * **Maven:** 3.6.0
 
 ### Help Test
