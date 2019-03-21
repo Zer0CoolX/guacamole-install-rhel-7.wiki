@@ -36,7 +36,7 @@ I test using the latest, stable release of given software. I will be listing OS 
 * **RHEL:** 7.6
 * **CentOS:** 7.6
 * **Guac Ver:** Stable 1.0.0
-* **MySQL Connector:** 8.0.15
+* **MySQL Connector:** 8.0.15 or 5.1.47 (8.x has a known issue that may affect some users. See issue #38 or [Common Mistakes](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Known-Issues-and-Common-Mistakes#common-mistakes) number 3 for more details)
 * **LIBJPEG-Turbo:** 2.0.2
 * **Maven:** 3.6.0
 
