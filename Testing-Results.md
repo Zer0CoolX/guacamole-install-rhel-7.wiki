@@ -16,7 +16,6 @@ I generally do my testing in 4 VM's, a RHEL and a CentOS based VM (both minimal 
 ### Default options I always select
 * I always use "/" as the URI.
 * I generally always use 4096bit key sizes. In rare cases I test with 2048bit.
-* I always leave the Java KeyStore prompts and the self-signed SSL cert prompts empty (generally you may enter things like country, email address, etc.)
 
 Everything else I try in different combinations. Its possible I may overlook a combination of options.
 
