@@ -1,8 +1,11 @@
 Here I will list (or brain dump) ideas and plans I have for the future of the Apache Guacamole install script. Some of this may be things I intend to do on my own, others are things I may need community help to accomplish. Nothing on this page is a guarantee or promise that a feature will be added. This is only representative of things I would like to incorporate into the script.
 
 ### Desired/Planned (In order of priority for me)
-1. Code clean up. Review and cleanup code prior to adding additional features.
-2. Adding options to install additional/multiple extensions other than just LDAP. Implementing additional extensions would take research and the means to test them. It is possible I may add all, some or none of the other extensions.
+1. Re-work how logging is handled.
+2. Re-word and better structure the output while the script is running.
+3. Add better error handling to the script.
+4. Code clean up. Review and cleanup code prior to adding additional features.
+5. Adding options to install additional/multiple extensions other than just LDAP. Implementing additional extensions would take research and the means to test them. It is possible I may add all, some or none of the other extensions.
 
 ### Implemented Changes
 1. ~~Check for root/sudo prior to running. I would like to test for this when the script is run and back out of the script with a message to the user to run it as root/sudo.~~ Added: 11/20/2018
