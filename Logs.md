@@ -2,7 +2,7 @@ The script generates a log file throughout its progress. The path to the log fil
 
 This file should consist of all the stdout and stderr output from most of the commands in the script as well as the echo'd "stages" of the script. It does not log your responses to the prompts at the start of the script and thus should not store any passwords entered other than the default Guacamole user name and password which is displayed upon completion and is highly recommended it should be changed.
 
-This is accomplished throughout the script by appending `>> $logfile  2>&1` to the end of most lines in the script which sends the output to the log file. The log file is much more complete than what is displayed on screen during the script.
+The log file is much more complete than what is displayed on screen during the script.
 
 In the event of a failure during the script, this log file should be the first thing to check in an effort to resolve problems with the script. If you find commands that do not output information into the log let me know (via an issue using the BUG template) so I can try and work out a way for the log to capture the missing command or output.
 
