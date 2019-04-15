@@ -21,6 +21,7 @@ Below is a list of some of the major features offered by using this Apache Guaca
 * Firewalld ports opened for HTTP, HTTPS, ports 8080 and 8443 automatically.
 * Option to install a custom Guacamole extension from a local `.jar` file, like my [Apache Guacamole Login Branding extension template](https://github.com/Zer0CoolX/guacamole-customize-loginscreen-extension).
 * Guacamole script generates a log of its activities to help with troubleshooting. More detail on the [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs) wiki page.
+* Error handling covering the installation process. On error the line that failed and exit code are displayed and logged and the script stops. If the failed line was not run as a background process the exact command is listed as well.
 
 ### Anticipated Features & Requests
 To get a glimpse at my plans for the future of the script see the [To-Do](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/To-Do:-Planned-and-Desired-Features) wiki page. If you have an idea for a feature that would benefit the majority of users, see the [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help)) wiki page and if applicable fill out an Issue using the "Feature request" template.
