@@ -11,6 +11,7 @@
   * [Installed Software](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Installed-Software)
   * [Step-by-Step Directions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Step-by-Step-Installation-Guide)
   * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
+  * [Error Handling](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Error-Handling)
 * Configuration
   * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
   * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
