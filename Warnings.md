@@ -11,6 +11,6 @@ The biggest warning: By using this instillation script you are doing so at your 
 
 ### Other Things to Know
 * The script runs `yum update`.
-* The script does NOT disable not set SELinux to permissive mode. It aims to correctly set the booleans and context of the required elements used by Guacamole and its dependent packages.
+* The script does NOT disable nor set SELinux to permissive mode. It aims to correctly set the booleans and context of the required elements used by Guacamole and its dependent packages.
 * The script opens the firewalld ports required for HTTP and HTTPS services as well as ports 8080/tcp and 8443/tcp on the server.
 * All the required services are enabled and started at the completion of the script. They should start automatically any time the server is restarted.
