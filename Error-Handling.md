@@ -1,7 +1,7 @@
 The install script for Apache Guacamole now (from build 4/15/2019 on) includes error handling for the installation portion of the script. This provides 2 major benefits:
 
 1. The script now stops on a handled error. Previously the script ran to the end giving the false impression it completed successfully regardless of if there were errors. It will now be clear if the script fails at any stange of the installation.
-2. The script will display (and log) the line number of the command that failed in the script and the exit code of the failed command. For commands that are not run as a background process, the full command is also displayed/logged as part of the error message. The log may still display a system generated error with similar information as the scripts error handling above the error handlers message.
+2. The script will display (and log) the line number of the command that failed in the script and the exit code of the failed command. The full command is also displayed/logged as part of the error message. The log may still display a system generated error with similar information as the scripts error handling above the error handlers message within the log.
 
 The error handling does NOT:
 
