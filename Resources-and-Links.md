@@ -7,3 +7,4 @@ This page will list as many helpful resources as I can compile for understanding
 - [Nginxconfig.io - Great site to generate configs](https://nginxconfig.io/) This is a bit more complex than the Mozilla tool, but also more powerful/complete.
 - [Qualys SSL Labs - SSL Server Test](https://www.ssllabs.com/ssltest/). Useful for testing the security of your Nginx/SSL configuration.
 - [Qualys SSL Labs - Server Rating Guide](https://github.com/ssllabs/research/wiki/SSL-Server-Rating-Guide). Helpful for understanding the scores provided by the test and how to accomplish higher scores overall.
+- [Mozilla Observatory](https://observatory.mozilla.org) Similar to Qualys SSL Labs test. Less detailed but provides recommendations based on results to help improve implementation.
