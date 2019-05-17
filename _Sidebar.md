@@ -14,6 +14,7 @@
   * [Error Handling](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Error-Handling)
 * Configuration
   * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
+  * [CSP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Content-Security-Policy-(CSP))
   * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
   * [Other Extensions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Other-Extensions)
   * [Custom Extension (Customize Login Screen)](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen)
