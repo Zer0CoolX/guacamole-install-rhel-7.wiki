@@ -11,6 +11,7 @@ Below is a list of some of the major features offered by using this Apache Guaca
 * Option to acquire a Let's Encrypt SSL certificate (with automated renewal).
 * Alternatively, generate and use a self-signed SSL certificate (or no certificate to configure SSL manually).
 * Nginx configured for a high level of security with an option for even greater security using only 256-bit or greater ciphers. Includes HSTS, forcing HTTPS, OCSP Stapling (when using a Let's Encrypt cert), and more. See the [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration) wiki page for details.
+* Nginx Content-Security-Policy (CSP) option to enable/disable CSP. Scores A+, 100/100 on Mozilla Observatory test. See the [CSP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Content-Security-Policy-(CSP)) wiki page for details.
 * Ability to change the URI path using Nginx. In other words, customize the portion of the URL after the public domain, hostname or IP used to access the Guacamole web client. IE: `https://mydomain.com` vs `https://mydomain.com/guacamole/` or `https://mydomain.com/mycustomURI/`
 * MariaDB authentication by default, completely configured for use with Apache Guacamole.
 * MariaDB hardened using `mysql_secure_installation` command automatically.
