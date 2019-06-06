@@ -1,11 +1,10 @@
 Here I will list (or brain dump) ideas and plans I have for the future of the Apache Guacamole install script. Some of this may be things I intend to do on my own, others are things I may need community help to accomplish. Nothing on this page is a guarantee or promise that a feature will be added. This is only representative of things I would like to incorporate into the script.
 
 ### Desired/Planned (In order of priority for me)
-1. Tweak error handling to use a single temporary text file to store information and clean up file on successful completion.
-2. Code clean up. Review and cleanup code prior to adding additional features.
-3. Review and refine the wiki and readme to better reflect the current state of the script.
-4. Adding options to install additional/multiple extensions other than just LDAP. Implementing additional extensions would take research and the means to test them. It is possible I may add all, some or none of the other extensions.
-5. Possibly add support for fail2ban into the script. (note: doing this is likely a long way off if it is added)
+1. Code clean up. Review and cleanup code prior to adding additional features.
+2. Review and refine the wiki and readme to better reflect the current state of the script.
+3. Adding options to install additional/multiple extensions other than just LDAP. Implementing additional extensions would take research and the means to test them. It is possible I may add all, some or none of the other extensions.
+4. Possibly add support for fail2ban into the script. (note: doing this is likely a long way off if it is added)
 
 ### Implemented Changes
 1. ~~Check for root/sudo prior to running. I would like to test for this when the script is run and back out of the script with a message to the user to run it as root/sudo.~~ Added: 11/20/2018
@@ -22,6 +21,7 @@ Here I will list (or brain dump) ideas and plans I have for the future of the Ap
 12. ~~Re-word and better structure the output while the script is running.~~ Completed: 4/8/2019
 13. ~~Add better error handling to the script.~~ Completed: 4/15/2019 Error handling applies to the install portion of the script and not the the menus/prompts. It will display and log the line number in the script that failed, the exit code and in the case of commands not run as a background process the exact command. This is intended to cover issues with the code itself and/or configuration. It is unlikely to uncover mis-configurations server side like entering the wrong info in prompts for your setup (unless it causes a later command to fail).
 14. ~~Error handling improved to always show the failed command and to more clearly output the message on screen.~~ Completed: 5/1/2019
+15. ~~Tweak error handling to use a single temporary text file to store information and clean up file on successful completion.~~ Completed: 6/6/2019. Temp variables used by the error handled get stored in a single file in the same directory the script is run from (just like the log file). The default is for this file to be deleted on successful completion, but can be changed via a constant/variable.
 
 ### Abandoned Ideas
 1. ~~Offering the option to compile Nginx with the ability to use TLS 1.3. Will require acquiring the nginx.src.rpm, altering the nginx.spec file and pointing it to the source for openssl 1.1.1+ acquired via a tar.gz. Then building and installing Nginx from the generated rpm. Trying to see if there is a good way to do this AND make updating Nginx easy/possible since its not coming from a repo/yum this way.~~ Note: 1/11/2019 I will not be pursuing this. The effort is simply not worth the reward. On the other hand, doing this would mean not getting updates via official repos...actually it means the only updates would be manual rebuilds of Nginx. Its likely better to just wait for RHEL/CentOS to officially include newer versions of OpenSSL and Nginx with support for TLS 1.3 baked in.
