@@ -35,7 +35,7 @@ I test using the latest, stable release of given software. I will be listing OS 
 * **RHEL:** 7.6
 * **CentOS:** 7.6
 * **Guac Ver:** Stable 1.0.0
-* **MySQL Connector:** 8.0.16 or 5.1.47 (8.x has a known issue with mariaDB that may affect some users. See issue [#38](https://github.com/Zer0CoolX/guacamole-install-rhel/issues/38) or [Common Mistakes](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Known-Issues-and-Common-Mistakes#common-mistakes) number 3 for more details). For now 5.x will be the default until I can confirm the issue with 8.x has been resolved.
+* **MySQL Connector:** 8.0.16 or 5.1.47. 8.x is the default used by the script.
 * **Maven:** 3.6.1
 
 ### Help Test
