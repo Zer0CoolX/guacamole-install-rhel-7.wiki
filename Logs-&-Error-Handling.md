@@ -1,4 +1,4 @@
-## Logs and Error Handler
+### Logs and Error Handler
 The Apache Guacamole installation script generates a log of its activites and also has error handling built in to help troubleshoot any issues that may arise when running the script.
 
 If you do run into an issue with the script, its critical to include the error message displayed by the script in any submitted issue. Its also important to include any other errors from the log in an issue. Be sure to remove any sensitive information like public IP, password(s), public domain, AD/LDAP info, etc.
