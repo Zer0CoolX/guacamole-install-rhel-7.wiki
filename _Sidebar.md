@@ -1,5 +1,5 @@
 * [Home](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki)
-* Guacamole Script Info
+* Script Information
   * [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings)
   * [Script Features](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Guacamole-Install-Script-Features)
   * [Variables](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Variables)
@@ -12,10 +12,14 @@
   * [Step-by-Step Directions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Step-by-Step-Installation-Guide)
   * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
   * [Error Handling](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Error-Handling)
-* Configuration
+* Primary Authentication
+  * MariaDB/database (default)
+  * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
+* Secondary Authentication
+  * TOTP
+* Options
   * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
   * [CSP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Content-Security-Policy-(CSP))
-  * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
   * [Other Extensions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Other-Extensions)
   * [Custom Extension (Customize Login Screen)](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Customizing-the-Apache-Guacamole-Login-Screen)
 * Help
