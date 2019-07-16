@@ -12,7 +12,7 @@
   * [MariaDB/database (default)]()
   * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
 * Secondary Authentication
-  * [TOTP]()
+  * [TOTP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/TOTP-2FA)
 * Options
   * [Nginx](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Nginx-Configuration)
   * [CSP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Content-Security-Policy-(CSP))
