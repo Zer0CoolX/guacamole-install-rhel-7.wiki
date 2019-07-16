@@ -9,7 +9,7 @@
   * [Testing Procedure](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Testing-Procedure)
   * [Step-by-Step Directions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Step-by-Step-Installation-Guide)
 * Primary Authentication
-  * [MariaDB/database (default)]()
+  * [MariaDB (default)]()
   * [LDAP and LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication)
 * Secondary Authentication
   * [TOTP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/TOTP-2FA)
