@@ -8,7 +8,6 @@
   * [Testing Results](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Testing-Results)
 * Installation
   * [Requirements](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Requirements)
-  * [Installed Software](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Installed-Software)
   * [Step-by-Step Directions](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Step-by-Step-Installation-Guide)
   * [Logs](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Logs)
   * [Error Handling](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Error-Handling)
