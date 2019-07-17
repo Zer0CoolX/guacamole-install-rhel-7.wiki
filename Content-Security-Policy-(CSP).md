@@ -2,7 +2,7 @@ Content Security Policy (CSP) is a line that can be optionally added to the Ngin
 
 CSP, in short, is an HTTP response header which helps reduce XSS risks in modern browsers by declaring which dynamic resources are allowed to load. Overall, the addition of CSP should further strengthen the security of a Guacamole implementation using this installation script and its other security features.
 
-That increased security may come at a cost of reduced compatibility, especially with older client OS's and Browsers. While I strive to test all aspects of the script and its results as completely as possible, it is possible that the addition of CSP may block or prevent features of Guacamole from functioning properly/at all. Should you find a case in which CSP blocks a function of Guacamole please report it using the [BUG] issue template.
+That increased security may come at a cost of reduced compatibility, especially with older client OS's and Browsers. While I strive to test all aspects of the script and its results as completely as possible, it is possible that the addition of CSP may block or prevent features of Guacamole from functioning properly/at all. Should you find a case in which CSP blocks a function of Guacamole please report it following the [How to Report an Issue](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help)) instructions.
 
 To measure the benefits of using CSP, especially comparing previous settings to future settings, I am using the following site:
 
