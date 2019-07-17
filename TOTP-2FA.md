@@ -16,6 +16,7 @@ With TOTP installed and configured on the server, it is currently enabled on a p
 This permission is not set by default for users in Guacmaole and needs to be set manually one-by-one (or via scripting which is beyond the scope of this document or my install script). There is currently an issue filed and a pull request to allow users to be automatically added to the JDBC module upon successful login from another module which could resolve the matter but is unlikely to be included in recent future releases of Guacamole (unlikely to be in 1.1.0, maybe 1.2.0 or later).
 
 https://issues.apache.org/jira/browse/GUACAMOLE-708
+
 https://github.com/apache/guacamole-client/pull/389
 
 ### Configuration
