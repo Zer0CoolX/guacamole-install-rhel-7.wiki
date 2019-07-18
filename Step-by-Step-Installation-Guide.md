@@ -1,3 +1,5 @@
+**Notice: (7/18/2019) This page of the wiki may be out-of-date at this time. It is the last page I need to update after making major changes to the flow of how the script works and presents menus. It should still be viable as a generalized guide but specific menus/features may be different, removed or new. I hope to have this updated within a couple weeks. Once complete this message will be gone. Thanks!**
+
 ## Installing Apache Guacamole
 This page will provide a step-by-step directions along with screenshots and/or gifs when appropriate demonstrating usage of the Apache Guacamole installation script. Be sure to read and review all the documentation in the repo prior to attempting to use the script. Its especially important to have read and reviewed the [Warnings](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Warnings), [Variables](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Variables) and [Requirements](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/Requirements) among other documentation. The [README](https://github.com/Zer0CoolX/guacamole-install-rhel) also provides some important information.
 
