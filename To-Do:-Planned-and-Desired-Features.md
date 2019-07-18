@@ -1,6 +1,6 @@
 I am using the Github feature "Projects" to keep track of planned, in progress, completed and cancelled features for the Guacamole installation script. This will make it easier to keep track of and maintain a history of various features.
 
-The [To-Do: planned and Desired Features](https://github.com/Zer0CoolX/guacamole-install-rhel/projects/2) project board will be the up-to-date place to keep track of activity regarding upcoming, in progress and completed features.
+The [To-Do: Planned and Desired Features](https://github.com/Zer0CoolX/guacamole-install-rhel/projects/2) project board will be the up-to-date place to keep track of activity regarding upcoming, in progress and completed features.
 
 I base these plans on my own ideas, suggestions/requests from users and various sources on the internet. If you have an idea please read over [How to Report Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/How-to-Report-Issues-(Bugs,-Feature-Request-and-Help)) for details on how to suggest or request features.
 
