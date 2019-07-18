@@ -1,5 +1,7 @@
 There are three (3) available templates for submitting an issue according to its nature.
 
+**If a submitted issue is not properly filled out, has an extremely small amount of information in it or has already been addressed in the wiki or other issues it is likely to be either ignored or closed without assistance.**
+
 ### Expectations Prior to Submitting
 There are some expectations that you must meet prior to submitting an issue. Read all of the documentation in the wiki (it changes, sometimes rapidly). Read the other submitted issues and double check the steps you took in using the script. Ensure you have the latest build/version of the script (if you are unsure just download it again).
 
@@ -14,5 +16,3 @@ When creating an issue, each template has a field for a title. This should be a 
 Each template includes questions to help me (and others) help you. Answer all of the questions to the best of your ability. In most cases, each question gives an example of the expected answer. Remove any of the example text before submitting the issue.
 
 Be as complete and thorough as possible. The more relevant information you provide in the request the better able others and/or myself will be able to help and resolve issues.
-
-**If a submitted issue is not properly filled out, has an extremely small amount of information in it or has already been addressed in the wiki or other issues it is likely to be either ignored or closed without assistance.**
