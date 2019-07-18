@@ -13,7 +13,6 @@ I base these plans on my own ideas, suggestions/requests from users and various 
 6. I do not intend to change course and turn this script into anything other than a bash script, like an Ansible playbook. My intention is to make this usable by the widest range of people with as few additional requirements or existing infrastructure as possible. A bash script ensures that this can be used on a minimal install of RHEL/CentOS without requiring additional packages or other servers/software already setup (just to run the Guacamole install).
 
 ### Old Historical Changes (List no longer updated)
-### Implemented Change History
 1. ~~Check for root/sudo prior to running. I would like to test for this when the script is run and back out of the script with a message to the user to run it as root/sudo.~~ Added: 11/20/2018
 2. ~~Adjust the script to install Certbot from the Distro's repository instead of downloading the standalone version. This should allow for Certbot to auto-renew certs instead of requiring manual renewal every 90 days. To do this I first need the ability to test LetEncrypt/Certbot myself.~~ Added: 1/8/2019
 3. ~~Remove the `iptables` portion of the script and assume `firewalld`.~~ Changed: 11/26/2018
