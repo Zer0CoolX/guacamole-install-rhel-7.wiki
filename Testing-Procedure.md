@@ -33,8 +33,8 @@ I test using the latest, stable release of given software. I will be listing OS 
 * **RHEL:** 7.6
 * **CentOS:** 7.6
 * **Guac Ver:** Stable 1.0.0
-* **MySQL Connector:** 8.0.16 or 5.1.47. 8.x is the default used by the script.
-* **Maven:** 3.6.1
+* **MySQL Connector:** 8.0.17 or 5.1.47. 8.x is the default used by the script.
+* **Maven:** 3.6.2
 
 ### Help Test
 I cannot possibly test every combination of features and choices. It would be a great help to have others test combinations of options and report issues back. The most helpful testing would be done on features I cannot test myself, like different combinations of extensions (when more than LDAP becomes available), various combinations of Nginx and SSL certificate (self-signed and/or Let's Encrypt) options, etc. I am not really interested in testing various software versions and/or older versions of software.
