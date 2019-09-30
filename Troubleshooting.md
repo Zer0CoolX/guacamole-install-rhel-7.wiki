@@ -6,7 +6,7 @@ Should an issue or error occur with the Apache Guacamole installation script its
 3. Review the [Issues](https://github.com/Zer0CoolX/guacamole-install-rhel/issues) section of the repo, both closed and open, to make sure the issue has not already been addressed.
 4. Make sure to set the `guac-install.sh` script to be executable as per the directions in the README. If not do so.
 5. The server you are installing on has an internet connection. If not this is required for the script to work.
-6. The server is running a fresh install of RHEL/CentOS and does not perform other roles, does not have other software (used by Guacamole or not) installed and has not had a previously failed attempt of this or other scripts run on it. This script is meant to install Apache Guacamole and its dependent programs for the first time on a "fresh" system. Attempting do use the script on a previously used or configured system is not supported.
+6. The server is running a fresh install of RHEL/CentOS and does not perform other roles, does not have other software (used by Guacamole or not) installed and has not had a previously failed attempt of this or other scripts run on it. This script is meant to install Apache Guacamole and its dependent programs for the first time on a "fresh" system. Attempting to use the script on a previously used or configured system is not supported.
 
 ### Helpful Steps to Gather Information
 1. If there was an error message on screen, take note of it. It should provide the line in the script that failed and exit code.
