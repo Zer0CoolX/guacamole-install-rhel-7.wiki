@@ -55,6 +55,7 @@ There are many other smaller/lesser known packages installed by the script not l
 **Major Optional/Conditional software installed by the Apache Guacamole installation script:**
 * `git` - Installed and used only if the source of install chosen is Git. This is downloaded and installed via yum from the available repos. 
 * `Apache Maven` - Only installed and used if the source of install chosen is Git. This is used to build Guacamole Client from Git.
+* `yum-versionlock` - Installed on RHEL/CentOS 7.7 and higher. Prevents `freerdp` from being installed/updated past version `1.0.2` (in version 7.7 they introduced 2.x which is not compatible with Guacamole 1.0.0)
 * `Guacamole Auth LDAP Extension` - An extension installed if the LDAP(S) was selected as the primary method of authentication. This allows Guacamole to use existing AD/LDAP for authentication. It is downloaded direct from Apache's official site.
 * ` Guacamole Auth TOTP Extension` - An extension installed when selecting TOTP as the 2FA option for secondary authentication. This will allow using a TOTP app/generator to use 6 digit one time use codes for 2FA. It is downloaded direct from Apache's official site.
 
