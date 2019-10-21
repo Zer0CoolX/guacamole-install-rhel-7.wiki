@@ -9,3 +9,4 @@ This page will list as many helpful resources as I can compile for understanding
 - [Qualys SSL Labs - Server Rating Guide](https://github.com/ssllabs/research/wiki/SSL-Server-Rating-Guide). Helpful for understanding the scores provided by the test and how to accomplish higher scores overall.
 - [Mozilla Observatory](https://observatory.mozilla.org) Similar to Qualys SSL Labs test. Less detailed but provides recommendations based on results to help improve implementation.
 - [Content-Security-Policy.com](https://content-security-policy.com/) Information about CSP and its parameters.
+- [Up and running with Apache Guacamole on CentOS 7](https://blog.ricosharp.com/posts/2019/Up-and-running-with-Apache-Guacamole-on-Centos7). Guide for setting up a Linux based AD DC. Useful as an LDAPS server for authentication into LDAP. Should be done on a server separate from Guacamole. Article is based on Ubuntu, I have tested with Debian 10.1.
