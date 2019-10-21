@@ -18,7 +18,7 @@ Be sure to read the [Requirements](https://github.com/Zer0CoolX/guacamole-instal
 
 **Additional Options Requirements:**
 * If using LDAP for primary authentication you will need a functional AD/LDAP server, a user with permissions to view/read entities in AD/LDAP and the proper parameters to connect to AD/LDAP. See the wiki post on [LDAP](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication).
-  * If using LDAPS, it is assumed the AD/LDAP server is already configured for LDAPS and that a certificate has been generated and exported as a `.cer` file. This certificate must be copied to a local directory on the server. See the wiki post on [LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication).
+  * If using LDAPS, it is assumed the AD/LDAP server is already configured for LDAPS and that a certificate has been generated and exported as a `.cer` file `.pem` can work as well in some circumstances). This certificate must be copied to a local directory on the server. See the wiki post on [LDAPS](https://github.com/Zer0CoolX/guacamole-install-rhel/wiki/LDAP-or-LDAPS-Authentication).
 * If using Let's Encrypt for an SSL cert you will need a public domain and need to have your network setup so that the Guacamole server has ports 80 and 443 (on the network equipment) opened/forwarded from the internet to the Guacamole server. Its best to setup a simple HTTP server on another box and verify that your public domain works prior to running the script.
 * If using a custom Guacamole extension, the extension must be in `.jar` file format and must be in a local folder on the server you run the script on.
 
