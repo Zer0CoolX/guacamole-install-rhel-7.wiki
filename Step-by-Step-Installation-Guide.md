@@ -52,7 +52,7 @@ Run the script as sudo/root from the directory it is in:
 
 # Options Menus
 ## 1. Source Menu
-The script is able to install from a stable release version or direct from the Apache Guacamole git repo. The "Source Menu" displays the current stable version (dictated by a static variable set in the script) and the current git version (pulled from the git repo automatically). **The "stable" version should always be selected** unless attempting to test new features in the git version of Guacamole which are untested for use with the script and may not work. **Note: I am unable to support issues/problems with using the script with git as the source.**
+The script is able to install from a stable release version or direct from the Apache Guacamole git repo. The "Source Menu" displays the current stable version (dictated by a static variable set in the script) and the current git version (pulled from the git repo automatically). **The "stable" version should always be selected** unless attempting to test new features in the git version of Guacamole which are untested for use with the script and may not work. **Note: I am unable to support issues/problems when using the script with git as the source.**
 
 ![Step 1 - Source](https://github.com/Zer0CoolX/guacamole-install-rhel/blob/master/demo-resources/Guac%201%20Source.gif)
 
