@@ -17,5 +17,6 @@ I highly recommend first testing this script in a test environment, like a VM un
 ### Other Things to Know
 * The script runs `yum update`.
 * The script requires SELinux (SEL) be active and in "Enforcing mode".
+* The script requires firewalld to be installed.
 * The script opens the firewalld ports required for HTTP and HTTPS services as well as ports 8080/tcp and 8443/tcp on the server.
 * The script requires being run as sudo/root
