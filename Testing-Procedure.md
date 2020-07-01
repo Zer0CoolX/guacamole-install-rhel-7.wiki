@@ -30,10 +30,10 @@ If I am able to get to the site, the login page loads and login without error I 
 ### Results
 I test using the latest, stable release of given software. I will be listing OS name/version, Guacamole version, MySQL connector, libjpeg-turbo and Maven. The below should work, I would recommend using the latest, tested and stable software for production use.
 
-* **RHEL:** 7.7
-* **CentOS:** 7.7
-* **Guac Ver:** Stable 1.1.0
-* **MySQL Connector:** 8.0.19 (Last tested 5.x version: 5.1.47. I will no longer try these as 8.x has proven to work now)
+* **RHEL:** 7.8
+* **CentOS:** 7.8
+* **Guac Ver:** Stable 1.2.0
+* **MySQL Connector:** 8.0.20 (Last tested 5.x version: 5.1.47. I will no longer try these as 8.x has proven to work now)
 * **Maven:** 3.6.3
 
 ### Help Test
